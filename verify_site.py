@@ -29,7 +29,8 @@ class Page(HTMLParser):
         if self.in_h1:self.heading+=data
 
 pages={str(p.relative_to(PUBLIC)):Page(p.read_text()) for p in PUBLIC.rglob('*.html')}
-available=set(json.loads((ROOT/'content/repository-paths.json').read_text()))
+inventory=ROOT/'content/repository-paths.json'
+available=set(json.loads(inventory.read_text())) if inventory.exists() else {str(p.relative_to(ROOT)) for p in PUBLIC.rglob('*') if p.is_file()}
 available|={'public/'+p for p in pages}
 available|={'public/assets/editorial.css','public/assets/documents.js'}
 errors=[];register=[]

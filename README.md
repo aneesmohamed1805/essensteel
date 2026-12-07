@@ -1,6 +1,10 @@
 # Essen Steel static review build
 
-Status: In Review. The reference is the latest revised homepage board, “Steel strands and wire-drawing line.png”. The homepage retains the process strip visible in that board. It uses the supplied logo and outline symbol at their native aspect ratios. Photographic regions are extracted from the board as illustrative review assets. Replace them with rights-cleared full-resolution source files and have product geometry reviewed before launch.
+Current edition: 7 December 2026. Status: In Review. The content-led redesign restores the corporate purpose, manufacturing technologies, original plant and laboratory photography, and eleven self-hosted PDF documents. Home, About, Manufacturing, Quality, Responsibility, Products, Applications and Partnership have distinct editorial compositions. All pages retain the rich mega menu, Essen logo proportions, Exo and orange/black/grey/white palette.
+
+The original PDF bytes and provenance are recorded in content/recovery-receipts.json. Page, product and evidence registers live under content/. Read [the current recovery review](content/website-recovery-review.md) for the certificate expiry findings and remaining client decisions. Historical migration notes below remain an audit trail, not current certification evidence.
+
+Cloudflare Pages review: https://essensteel-git-review.pages.dev/. Branch: review. Production publication is not authorised by this review work.
 
 ## Run
 

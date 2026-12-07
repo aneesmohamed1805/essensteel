@@ -75,3 +75,15 @@ Result: varied editorial compositions, original plant/line/lab photography, purp
 ## Review and launch decisions
 
 Keep staging noindex/nofollow, robots block and X-Robots-Tag. No public-domain canonical or sitemap activation during review. Before launch: current certificates and policy revisions, approved product data sheets, corporate copy approval, project evidence and image rights, working Mailgun endpoint and tested delivery, privacy/cookie review, final canonicals/sitemap/indexability and redirects. Production publication remains a separate explicit authorisation.
+
+## Verification completed
+
+- Python generator executed successfully. A pre-existing unescaped inline CSS brace error was fixed so source generation is reproducible.
+- Generated 23 pages. Checked one H1, title, meta description and staging robots directive on each; checked local page links, fragments and image references against repository files.
+- Confirmed all eleven PDFs and their eleven actual document thumbnails exist in the repository. Recovery receipts contain file sizes, page counts and byte checksums. Source files remain unchanged.
+- Confirmed eleven exact legacy PDF redirect entries. Redirect serving still requires final launch-domain verification.
+- Cloudflare Pages deployment succeeded. Desktop browser review covered Home, About, Manufacturing, Quality/certificate collection and Document Centre.
+- Document categories returned three management-system records; search for 45001 returned one. All eleven records are present. Visible document preview images loaded.
+- At 390px viewport, About, Manufacturing, ACSR product and Document Centre showed no horizontal document overflow. The mobile document cards and scrollable mega menu were inspected. Escape closed the open menu.
+- Desktop mega-menu and corporate links inspected; Manufacturing includes Overview, Green Manufacturing, Brochures, Quality and Document Centre. Contact form layout retained; no submission or routing test performed because Mailgun integration remains outstanding.
+- Content approval remains In Review even where implementation and browser behaviour have been Verified. Current certification and other held claims remain open decisions.
