@@ -265,3 +265,5 @@ main > .hero-slider + .section:has(> .steps) {
 .main-navigation .button:hover{color:#000}
 @media(max-width:1100px) and (min-width:761px){.mega-grid{grid-template-columns:1.1fr 1fr 1fr 1fr}.mega-aside{grid-column:1/-1;flex-direction:row;gap:1.5rem;border-left:0;border-top:1px solid #d5d5d5;padding:1rem 0 0;align-items:center}.mega-aside .eyebrow{display:none}.mega-aside h3,.mega-aside p{margin:0}.mega-aside>.textlink{padding:0;margin:0;white-space:nowrap}}
 @media(max-width:760px){.site-header{flex-direction:column;align-items:flex-start}.main-navigation{width:100%;gap:.5rem 1rem;font-size:.9rem}.mega-menu summary{padding:.5rem 0}.mega-panel{left:0;transform:none;width:100%;padding:1.25rem;max-height:70dvh}.mega-grid{grid-template-columns:1fr 1fr;gap:1.5rem}.mega-intro{grid-column:1/-1}.mega-intro h2{max-width:26ch}.mega-links{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.mega-aside{grid-column:1/-1;border-left:0;border-top:1px solid #d5d5d5;padding:1rem 0 0}.mega-panel h3{font-size:1rem}.mega-panel p{font-size:.85rem}}
+
+@media(min-width:761px){.mega-intro>.button{margin-top:auto}.mega-intro>p{margin-bottom:1.5rem}}
