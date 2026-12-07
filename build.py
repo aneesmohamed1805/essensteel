@@ -156,10 +156,11 @@ def homepage_hero():
     opening = '<section class="hero"><img class="outline" src="/assets/outline.png" alt=""><div class="wrap"><h1>Steel Wire. Steel Strand.</h1><p>Made in Abu Dhabi for concrete infrastructure, overhead power networks and industrial production.</p>'+button('/products/','Explore Products')+'<small class="hero-caption">Illustrative infrastructure project</small></div></section>'
     opening = opening.replace('<section class="hero">', '<section class="hero hero-slide" data-slide-title="Essen Steel" aria-label="1 of 8">', 1)
     slides = [opening]
+    slide_images = {'infra': 'hero-real-infra.webp', 'construction': 'hero-real-construction.webp', 'manufacturing': 'hero-real-manufacturing.webp'}
     for index, (key, title, description) in enumerate(hero_applications, 2):
         slides.append(
             f'<section class="hero hero-slide hero-application" hidden data-slide-title="{escape(title, quote=True)}" '
-            f'data-slide-image="hero-{key}.webp" aria-label="{index} of {len(hero_applications) + 1}">'
+            f'data-slide-image="{slide_images.get(key, "hero-"+key+".webp")}" aria-label="{index} of {len(hero_applications) + 1}">'
             f'<div class="wrap"><span class="eyebrow">Applications</span><h2>{escape(title)}</h2>'
             f'<p>{escape(description)}</p>{button("/sectors/#" + key, "Explore application")}'
             '<small class="hero-caption">Illustrative application</small></div></section>'
