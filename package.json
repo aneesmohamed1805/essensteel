@@ -1,0 +1,6 @@
+{
+  "name": "essensteel-review",
+  "private": true,
+  "type": "module",
+  "scripts": {"test:brochures": "node test_brochure_registration.mjs"}
+}

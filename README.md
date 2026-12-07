@@ -1,5 +1,15 @@
 # Essen Steel static review build
 
+## Client input reconciliation — 7 December 2026
+
+The latest supplied brand and technical inputs are implemented by `client_updates.py`, after the editorial baseline in `redesign.py`. The review now has 43 pages, 28 indexed documents, eleven product routes, seven rich mega-menu groups, dedicated Innovation, Markets, Projects, News, Events, Policies and Certifications routes, and nine brochure registration journeys. See [the comment-by-comment review and waiting list](content/client-comments-review.md).
+
+Brochure registration runs through Cloudflare Pages Functions. Required environment settings are `MAILGUN_API_KEY`, `MAILGUN_DOMAIN` and a strong separate `BROCHURE_DOWNLOAD_SECRET`. Optional settings are `MAILGUN_API_BASE` (`https://api.mailgun.net` or `https://api.eu.mailgun.net`), `MAILGUN_FROM` and `BROCHURE_LEADS_TO` (defaults to the sales address). Do not put credentials in source or browser scripts. An unconfigured or failed delivery returns an honest unavailable/error state and does not issue a download URL. Successful delivery issues a document-specific HMAC URL valid for 30 minutes; document middleware validates access. Policies and certificates are ungated.
+
+Run `python3 build.py`, `python3 verify_site.py` and `node test_brochure_registration.mjs`. The registration tests mock all message delivery. Live Mailgun delivery and final privacy review remain pending. The original contact form remains a separate integration task. Do not publish the supplied raw certificate ZIPs: the public BIS LRPC copy excludes the invoice/correspondence, and the BIS GI public copy removes private residential correspondence details.
+
+The supplied 2026 corporate PDF is cover artwork only. Keep the existing full brochure until the complete replacement arrives. Three product environmental verification statements require their corresponding EPD/LCA calculations, which have not been supplied. Some newer approvals have nevertheless expired; their own dates and scope are shown. Named case studies and dated event listings await client selection/input. Production and DNS are unchanged.
+
 Current edition: 7 December 2026. Status: In Review. The content-led redesign restores the corporate purpose, manufacturing technologies, original plant and laboratory photography, and eleven self-hosted PDF documents. Home, About, Manufacturing, Quality, Responsibility, Products, Applications and Partnership have distinct editorial compositions. All pages retain the rich mega menu, Essen logo proportions, Exo and orange/black/grey/white palette.
 
 The original PDF bytes and provenance are recorded in content/recovery-receipts.json. Page, product and evidence registers live under content/. Read [the current recovery review](content/website-recovery-review.md) for the certificate expiry findings and remaining client decisions. Historical migration notes below remain an audit trail, not current certification evidence.

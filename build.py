@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from redesign import upgrade_navigation
+from client_updates import main_navigation as client_navigation, finalise_page
 
 root = Path(__file__).parent / 'public'
 nav = [('Products','products'),('Applications','sectors'),('Manufacturing','technology'),('Insights','insights'),('Contact','contact')]
@@ -64,8 +65,9 @@ def main_navigation():
 def page(path,title,description,body):
     if 'data-design="editorial"' not in body:
         body = place_images(path, body)
+    body = finalise_page(body)
     links = ''.join(link('/'+slug+'/',name) for name,slug in nav)
-    main_menu = upgrade_navigation(main_navigation())
+    main_menu = client_navigation()
     footer_links = link('/about/','About') + links
     logo = '<a href="/" aria-label="Essen Steel home"><img class="logo" src="/assets/logo.webp" alt="Essen Steel" width="156" height="80"></a>'
     target = root / path / 'index.html' if path != '404.html' else root / path
@@ -84,13 +86,13 @@ def page(path,title,description,body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/editorial.css"></head>
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/client-edition.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="wrap bar site-header">{logo}<nav class="main-navigation" aria-label="Main">{main_menu}</nav></header>
+<header class="wrap bar site-header"><div class="header-utility"><a href="tel:+97125109000">Call 02 510 9000</a><a href="https://www.linkedin.com/company/essen-steel/" target="_blank" rel="noopener">LinkedIn ↗</a></div>{logo}<nav class="main-navigation" aria-label="Main">{main_menu}</nav></header>
 <script src="/assets/navigation.js" defer></script>\n<main id="main">{body}</main>
 <footer class="footer"><div class="wrap"><div class="bar">{logo}<nav aria-label="Footer">{footer_links}</nav></div>
 <div class="row"><span>© 2026 Essen Steel</span><nav aria-label="Company">
-{link('/projects/','Projects')}{link('/privacy-policy/','Privacy')}{link('/cookies/','Cookies')}</nav></div></div></footer>
+{link('/policies/','Policies')}{link('/certifications/','Certifications')}{link('https://www.linkedin.com/company/essen-steel/','LinkedIn')}{link('/privacy-policy/','Privacy')}{link('/cookies/','Cookies')}</nav></div></div></footer>
 </body></html>''',encoding='utf-8')
 
 interior_visuals = {
@@ -423,3 +425,5 @@ interior('404.html','Page unavailable','The address may have changed.',button('/
 # Compose the content-rich edition after generating unchanged utility pages.
 from redesign import rebuild
 rebuild(globals())
+from client_updates import rebuild as apply_client_inputs
+apply_client_inputs(globals())

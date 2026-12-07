@@ -1,0 +1,170 @@
+[
+  {
+    "id": "strand-production",
+    "source": "Essen_LRPC-Strands-Brochure-p1-18.jpeg",
+    "url": "/assets/essen/strand-production.webp",
+    "width": 1635,
+    "height": 1238,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "drawing-factory",
+    "source": "Essen_LRPC-Strands-Brochure-p2-0.jpeg",
+    "url": "/assets/essen/drawing-factory.webp",
+    "width": 1650,
+    "height": 782,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "process-monitoring",
+    "source": "Essen_LRPC-Strands-Brochure-p2-1.jpeg",
+    "url": "/assets/essen/process-monitoring.webp",
+    "width": 774,
+    "height": 460,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "strand-coil",
+    "source": "Essen_LRPC-Strands-Brochure-p2-8.jpeg",
+    "url": "/assets/essen/strand-coil.webp",
+    "width": 559,
+    "height": 625,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "strand-packing",
+    "source": "Essen_LRPC-Strands-Brochure-p3-0.jpeg",
+    "url": "/assets/essen/strand-packing.webp",
+    "width": 372,
+    "height": 281,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "strand-stock",
+    "source": "Essen_LRPC-Strands-Brochure-p3-1.jpeg",
+    "url": "/assets/essen/strand-stock.webp",
+    "width": 357,
+    "height": 280,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "acsr-reel",
+    "source": "Essen_ACSR-Brochure-p2-6.jpeg",
+    "url": "/assets/essen/acsr-reel.webp",
+    "width": 375,
+    "height": 354,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "acsr-core",
+    "source": "Essen_ACSR-Brochure-p2-10.jpeg",
+    "url": "/assets/essen/acsr-core.webp",
+    "width": 420,
+    "height": 448,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "cable-wire-stock",
+    "source": "Essen_Cable-Armoured-Galvanised-Wire--Brochure-p2-0.jpeg",
+    "url": "/assets/essen/cable-wire-stock.webp",
+    "width": 1346,
+    "height": 525,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "as-wire-section",
+    "source": "Essen_AS-Wire-Brochure-p3-0.jpeg",
+    "url": "/assets/essen/as-wire-section.webp",
+    "width": 452,
+    "height": 581,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "galvanising-factory",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p1-18.jpeg",
+    "url": "/assets/essen/galvanising-factory.webp",
+    "width": 1657,
+    "height": 1238,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "galvanising-hall",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p2-7.jpeg",
+    "url": "/assets/essen/galvanising-hall.webp",
+    "width": 1651,
+    "height": 961,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "wire-takeup",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p3-0.jpeg",
+    "url": "/assets/essen/wire-takeup.webp",
+    "width": 636,
+    "height": 651,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "wire-takeup-detail",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p3-1.jpeg",
+    "url": "/assets/essen/wire-takeup-detail.webp",
+    "width": 580,
+    "height": 650,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "galvanised-coils",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p3-2.jpeg",
+    "url": "/assets/essen/galvanised-coils.webp",
+    "width": 1278,
+    "height": 813,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "digital-control",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p3-3.jpeg",
+    "url": "/assets/essen/digital-control.webp",
+    "width": 557,
+    "height": 418,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "wire-dispatch",
+    "source": "Essen_Hot-Dipped-Galvanized-Steel-Wire-Brochure-p4-0.jpeg",
+    "url": "/assets/essen/wire-dispatch.webp",
+    "width": 1079,
+    "height": 506,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "cold-drawn-coil",
+    "source": "Essen_Cold-Drawn-Steel-Wire-Brochure-p1-19.jpeg",
+    "url": "/assets/essen/cold-drawn-coil.webp",
+    "width": 1057,
+    "height": 1039,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "drawn-wire-pack",
+    "source": "Essen_Cold-Drawn-Steel-Wire-Brochure-p1-21.jpeg",
+    "url": "/assets/essen/drawn-wire-pack.webp",
+    "width": 574,
+    "height": 525,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "spring-forms",
+    "source": "Essen_Cold-Drawn-Steel-Wire-Brochure-p2-5.jpeg",
+    "url": "/assets/essen/spring-forms.webp",
+    "width": 449,
+    "height": 503,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  },
+  {
+    "id": "pc-wire-coils",
+    "source": "Essen_PC-Wire-Brochure-p2-5.jpeg",
+    "url": "/assets/essen/pc-wire-coils.webp",
+    "width": 908,
+    "height": 445,
+    "usage": "Client brochure product or factory photograph; preserve geometry"
+  }
+]

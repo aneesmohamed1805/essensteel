@@ -31,6 +31,7 @@ class Page(HTMLParser):
 pages={str(p.relative_to(PUBLIC)):Page(p.read_text()) for p in PUBLIC.rglob('*.html')}
 inventory=ROOT/'content/repository-paths.json'
 available=set(json.loads(inventory.read_text())) if inventory.exists() else {str(p.relative_to(ROOT)) for p in PUBLIC.rglob('*') if p.is_file()}
+available|={str(p.relative_to(ROOT)) for p in PUBLIC.rglob('*') if p.is_file()}
 available|={'public/'+p for p in pages}
 available|={'public/assets/editorial.css','public/assets/documents.js'}
 errors=[];register=[]
@@ -52,14 +53,21 @@ for path,page in pages.items():
     register.append({'url':url,'title':page.title,'description':page.description,'h1':page.heading,'status':'In Review','environment':'Cloudflare Pages review','internal_links':sorted(set(x for x in page.links if x.startswith('/'))),'images':page.images,'cta':'Discuss requirements; product and document routes','evidence_gaps':'See website-recovery-review.md; current certificates and approved data sheets required'})
 downloads=pages['downloads/index.html']
 pdfs={x for x in downloads.links if x.endswith('.pdf')}
-assert len(pdfs)==11,(len(pdfs),pdfs)
-for required in ['Vision &amp; Mission','Local Producer.','Global Supplier.']:
+assert len(pdfs)==19,(len(pdfs),pdfs)
+brochures={x for x in downloads.links if x.startswith('/brochures/')}
+assert len(brochures)==9,(len(brochures),brochures)
+for required in ['Our vision','Our mission','Core Values']:
     assert required in (PUBLIC/'about/index.html').read_text(),required
-assert len(re.findall(r'data-document data-category=',(PUBLIC/'downloads/index.html').read_text()))==11
+assert len(re.findall(r'data-document data-category=',(PUBLIC/'downloads/index.html').read_text()))==28
 assert 'CL19020721' in (PUBLIC/'downloads/index.html').read_text()
-assert 'expired 26 November 2021' in (PUBLIC/'downloads/index.html').read_text()
+assert '23 June 2028' in (PUBLIC/'downloads/index.html').read_text()
+assert 'Renewal required' in (PUBLIC/'downloads/index.html').read_text()
+assert 'data-region="Asia"' in (PUBLIC/'products/index.html').read_text()
+assert 'data-region="Asia"' in (PUBLIC/'projects/index.html').read_text()
+for path in ['policies','certifications','innovation','news','events','markets']:
+    assert (PUBLIC/path/'index.html').exists(),path
 assert len((PUBLIC/'_redirects').read_text().splitlines())==11
 (ROOT/'content/page-register.json').write_text(json.dumps(register,indent=2))
 if errors:
     print(json.dumps(errors,indent=2));raise SystemExit(1)
-print(f'Passed: {len(pages)} pages, 11 PDF downloads, 11 legacy PDF redirects, H1s, metadata, staging robots, image references, links and anchors')
+print(f'Passed: {len(pages)} pages, 28 document records, 9 brochure registration routes, 19 ungated certificate/policy PDFs, legacy redirects, metadata, staging robots, image references, links and anchors')

@@ -1,86 +1,266 @@
 [
   {
-    "name": "PC Strand",
+    "name": "LRPC Strand",
     "url": "/products/pc/",
-    "category": "Infrastructure",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Prestressing strand for concrete structures such as bridges, rail infrastructure and buildings.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/lrpc-brochure.pdf",
-    "photography": "catalogue-pc",
-    "status": "In Review"
+    "category": "Concrete reinforcement",
+    "description": "Low-relaxation seven-wire steel strand for prestressed concrete. The strand introduces compression into the concrete as part of the designed structural system.",
+    "brochure": "/brochures/lrpc-brochure/",
+    "profile": [
+      [
+        "Construction",
+        "Seven-wire, low-relaxation prestressing strand"
+      ],
+      [
+        "Literature coverage",
+        "ASTM, BS and other listed national standard tables"
+      ],
+      [
+        "Selection factors",
+        "Nominal diameter, tensile grade, relaxation class and packing"
+      ]
+    ],
+    "image": "/assets/essen/strand-production.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
+  },
+  {
+    "name": "PC Wire",
+    "url": "/products/pc-wire/",
+    "category": "Concrete reinforcement",
+    "description": "Steel wire for prestressed concrete reinforcement. PC wire and seven-wire PC strand are distinct products; match the construction to the design specification.",
+    "brochure": "/brochures/pc-wire-brochure/",
+    "profile": [
+      [
+        "Material form",
+        "Prestressing wire, distinct from seven-wire strand"
+      ],
+      [
+        "Literature references",
+        "ASTM A421/A421M and BS 5896 are listed"
+      ],
+      [
+        "Selection factors",
+        "Wire designation, surface finish, relaxation and coil arrangement"
+      ]
+    ],
+    "image": "/assets/essen/pc-wire-coils.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   },
   {
     "name": "ACSR Steel Core Wire & Strand",
     "url": "/products/acsr/",
-    "category": "Power Transmission",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Steel core wire and strand for aluminium conductor steel reinforced (ACSR) used in overhead power transmission. Essen supplies the steel core component.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/company-brochure.pdf",
-    "photography": "catalogue-acsr",
-    "status": "In Review"
+    "category": "Energy & cable systems",
+    "description": "Steel core wire and strand for reinforcement within ACSR overhead conductors. Essen supplies the steel core component, rather than the complete aluminium conductor.",
+    "brochure": "/brochures/acsr-brochure/",
+    "profile": [
+      [
+        "Available forms in the literature",
+        "Single wire, seven-wire strand and nineteen-wire strand"
+      ],
+      [
+        "Literature references",
+        "IEC 60888, BS EN 50189 and ASTM B498/B498M are listed"
+      ],
+      [
+        "Selection factors",
+        "Core construction, wire grade, coating and finished conductor design"
+      ]
+    ],
+    "image": "/assets/essen/acsr-reel.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   },
   {
-    "name": "Galvanised Steel Wire",
+    "name": "Aluminium-Clad Steel Wire",
+    "url": "/products/as-wire/",
+    "category": "Energy & cable systems",
+    "description": "AS wire combines a steel core with an aluminium cladding layer. The supplied literature covers conductor cores, ground wire and OPGW-related wire applications.",
+    "brochure": "/brochures/as-wire-brochure/",
+    "profile": [
+      [
+        "Construction",
+        "Steel core with a bonded aluminium cladding layer"
+      ],
+      [
+        "Process described",
+        "Continuous extrusion bonds aluminium to the steel wire"
+      ],
+      [
+        "Applications in the literature",
+        "Conductor core, ground wire, guy wire and OPGW-related wire"
+      ]
+    ],
+    "image": "/assets/essen/as-wire-section.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
+  },
+  {
+    "name": "Cable Armouring Galvanised Wire",
+    "url": "/products/cable-armouring/",
+    "category": "Energy & cable systems",
+    "description": "Galvanised steel wire for the armouring layer of a cable. Specify the mechanical properties, coating and cable-manufacturing requirements.",
+    "brochure": "/brochures/cable-armouring-brochure/",
+    "profile": [
+      [
+        "Role",
+        "Wire within the armouring layer of the cable"
+      ],
+      [
+        "Properties to confirm",
+        "Diameter, tensile strength, elongation and zinc coating"
+      ],
+      [
+        "Supply arrangement",
+        "Coil dimensions, pack weight and marking to match the cable line"
+      ]
+    ],
+    "image": "/assets/essen/cable-wire-stock.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
+  },
+  {
+    "name": "Submarine Cable Armouring Wire",
+    "url": "/products/submarine-armouring/",
+    "category": "Energy & cable systems",
+    "description": "Steel armouring wire supplied to cable manufacturers for submarine cable constructions. Essen\u2019s material is a component of the finished cable system.",
+    "brochure": "/brochures/submarine-brochure/",
+    "profile": [
+      [
+        "Role",
+        "Steel armouring material for submarine cable construction"
+      ],
+      [
+        "Literature coverage",
+        "Submarine and terrain cable wire classes are shown separately"
+      ],
+      [
+        "Properties to confirm",
+        "Mechanical properties, coating, wire diameter and coil arrangement"
+      ]
+    ],
+    "image": "/assets/essen/wire-dispatch.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
+  },
+  {
+    "name": "Hot-Dip Galvanised Steel Wire",
     "url": "/products/galv/",
-    "category": "Fencing and industrial use",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Zinc-coated steel wire for applications such as fencing, cable armouring and nail manufacture.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/company-brochure.pdf",
-    "photography": "catalogue-galv",
-    "status": "In Review"
+    "category": "Engineering & industry",
+    "description": "Zinc-coated steel wire for industrial processing, fencing and agricultural applications. Coating class and mechanical properties are selected for the end use.",
+    "brochure": "/brochures/galvanised-brochure/",
+    "profile": [
+      [
+        "Finish",
+        "Hot-dip zinc coating on steel wire"
+      ],
+      [
+        "Literature coverage",
+        "Commercial and heavy galvanising; soft, hard and high-tensile classes"
+      ],
+      [
+        "Applications",
+        "Industrial processing, fencing, mesh, binding and agriculture"
+      ]
+    ],
+    "image": "/assets/essen/galvanised-coils.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
+  },
+  {
+    "name": "Cold Drawn Steel Wire",
+    "url": "/products/cold-drawn/",
+    "category": "Engineering & industry",
+    "description": "Steel wire drawn to the required size for downstream manufacture. The supplied literature distinguishes cold drawn and spring wire grades and their applications.",
+    "brochure": "/brochures/cold-drawn-brochure/",
+    "profile": [
+      [
+        "Material form",
+        "Steel wire reduced through a drawing process"
+      ],
+      [
+        "Literature coverage",
+        "Separate cold drawn and spring wire profiles"
+      ],
+      [
+        "Selection factors",
+        "Material grade, diameter, mechanical properties, finish and pack format"
+      ]
+    ],
+    "image": "/assets/essen/cold-drawn-coil.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   },
   {
     "name": "Mattress Spring Wire",
     "url": "/products/spring/",
-    "category": "Bedding",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Steel wire for manufacturers that form springs for mattress assemblies.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/company-brochure.pdf",
-    "photography": "catalogue-spring",
-    "status": "In Review"
+    "category": "Engineering & industry",
+    "description": "Steel wire formed by bedding manufacturers into spring components. Confirm the wire grade, dimensions and pack arrangement for the spring-forming process.",
+    "brochure": "/brochures/cold-drawn-brochure/",
+    "profile": [
+      [
+        "Downstream process",
+        "Spring forming for bedding and general engineering"
+      ],
+      [
+        "Literature reference",
+        "EN 10270-1 spring-wire information is included"
+      ],
+      [
+        "Selection factors",
+        "Spring design, wire class, diameter and feeding arrangement"
+      ]
+    ],
+    "image": "/assets/essen/spring-forms.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   },
   {
     "name": "Duct Wire",
     "url": "/products/duct/",
-    "category": "Cable installation",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Steel wire used in duct, cable installation and construction applications.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/company-brochure.pdf",
-    "photography": "catalogue-duct",
-    "status": "In Review"
+    "category": "Engineering & industry",
+    "description": "Steel wire for duct and cable-installation requirements. Describe the intended function, dimensions, handling and pack requirements in the enquiry.",
+    "brochure": "/brochures/company-brochure/",
+    "profile": [
+      [
+        "Intended use",
+        "Duct and cable-installation requirements"
+      ],
+      [
+        "Details to provide",
+        "Installation method, wire dimensions and handling requirements"
+      ],
+      [
+        "Documentation",
+        "Request the current product-specific data for your requirement"
+      ]
+    ],
+    "image": "/assets/essen/drawn-wire-pack.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   },
   {
     "name": "Specialist Wires",
     "url": "/products/special/",
-    "category": "Industrial and agricultural use",
-    "approved_datasheet": "Not supplied; brochure reference only",
-    "dimensions": "Confirm against current approved data sheet",
-    "coating": "Confirm for product and order",
-    "packaging": "Confirm for order",
-    "applications": "Wire for cable armouring, fencing, nail manufacture and agricultural applications.",
-    "certification": "Current product scope required",
-    "brochure": "/documents/company-brochure.pdf",
-    "photography": "catalogue-special",
-    "status": "In Review"
+    "category": "Engineering & industry",
+    "description": "Wire for downstream forming, nail manufacture, binding and other specified industrial uses. Discuss the finished application and required wire properties.",
+    "brochure": "/brochures/cold-drawn-brochure/",
+    "profile": [
+      [
+        "Application-led selection",
+        "Nail manufacture, binding, forming and other industrial requirements"
+      ],
+      [
+        "Details to provide",
+        "Finished component, forming operation, coating and mechanical properties"
+      ],
+      [
+        "Technical route",
+        "Confirm the relevant product and literature with the technical team"
+      ]
+    ],
+    "image": "/assets/essen/wire-takeup-detail.webp",
+    "status": "In Review",
+    "evidence": "Client-supplied product literature; confirm exact order data and current scope"
   }
 ]
