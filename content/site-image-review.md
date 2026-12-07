@@ -34,3 +34,9 @@ No claim of Expo City participation, Messe Essen affiliation, or specific materi
 An AMANA project-page image returned a generic welding/steelwork visual rather than an identifiable Essen factory view; it was excluded. The source page remains useful only as evidence of the factory construction project: https://www.groupamana.com/project/essen-steel-industry-factory/
 
 Generated imagery is recorded as application/context imagery, with authentic reference files and originals retained separately. `site-image-review-register.json` contains prompts, asset paths, status and hashes. `slider-research-review.md` records the bridge/rail research and exact supply-scope evidence.
+
+## Review-environment verification
+
+Confirmed all nine slider positions, current image paths and the one-visible-slide state in Chrome. Checked the opening, rail and downstream manufacturing scenes on desktop and mobile, with readable HTML copy and working previous/next controls. Mobile rail crop is biased toward the locomotive. Checked updated About, Sustainability, Partnership, Markets and Projects hero images for correct asset paths and desktop overflow; the manufacturing application chapter shows downstream wire products. The compact mobile menu remains intact.
+
+Site checks pass for 43 pages, metadata, staging noindex, links, anchors, images and document routes. Visuals remain In Review for client judgement. Production unchanged.
