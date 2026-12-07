@@ -150,22 +150,25 @@ factory = '<div class="factory"><div class="factory-inner"><div class="wrap"><sp
 hero_applications = [('infra', 'Infrastructure', 'Prestressing strand for concrete bridges, rail structures and civil works.'), ('construction', 'Construction', 'PC strand for precast and post-tensioned concrete construction.'), ('power', 'Power Transmission', 'Steel core wire and strand for ACSR overhead conductors.'), ('telecommunications', 'Telecommunications', 'Steel wire for duct and cable installation applications.'), ('other', 'Agriculture and Fencing', 'Galvanised steel wire for fencing, mesh and crop support.'), ('manufacturing', 'Manufacturing', 'Specialist wire for downstream forming and industrial applications.'), ('bedding', 'Bedding', 'Steel spring wire for mattress component manufacturing.')]
 
 def homepage_hero():
+    applications = list(hero_applications)
+    applications.insert(1, ('rail', 'Rail infrastructure', 'PC strands for hollow-core slabs used in Etihad Rail micro stations and platforms.'))
+    count = len(applications) + 1
     opening = '<section class="hero"><img class="outline" src="/assets/outline.png" alt=""><div class="wrap"><h1>Steel Wire. Steel Strand.</h1><p>Made in Abu Dhabi for concrete infrastructure, overhead power networks and industrial production.</p>'+button('/products/','Explore Products')+'</div></section>'
-    opening = opening.replace('<section class="hero">', '<section class="hero hero-slide" data-slide-title="Essen Steel" aria-label="1 of 8">', 1)
+    opening = opening.replace('<section class="hero">', f'<section class="hero hero-slide" data-slide-title="Essen Steel" aria-label="1 of {count}">', 1)
     slides = [opening]
-    slide_images = {'infra': 'hero-real-infra.webp', 'construction': 'hero-real-construction.webp', 'manufacturing': 'hero-real-manufacturing.webp'}
-    for index, (key, title, description) in enumerate(hero_applications, 2):
+    for index, (key, title, description) in enumerate(applications, 2):
+        destination = 'infra' if key == 'rail' else key
         slides.append(
             f'<section class="hero hero-slide hero-application" hidden data-slide-title="{escape(title, quote=True)}" '
-            f'data-slide-image="{slide_images.get(key, "hero-"+key+".webp")}" aria-label="{index} of {len(hero_applications) + 1}">'
+            f'data-slide-image="sliders/{key}-v1.webp" aria-label="{index} of {count}">'
             f'<div class="wrap"><span class="eyebrow">Applications</span><h2>{escape(title)}</h2>'
-            f'<p>{escape(description)}</p>{button("/sectors/#" + key, "Explore application")}'
+            f'<p>{escape(description)}</p>{button("/sectors/#" + destination, "Explore application")}'
             '</div></section>'
         )
     controls = (
         '<div class="hero-controls" hidden aria-label="Slide controls">'
         '<button type="button" data-slide-step="-1" aria-label="Previous slide">←</button>'
-        '<span class="hero-counter" aria-hidden="true">1 / 8</span>'
+        f'<span class="hero-counter" aria-hidden="true">1 / {count}</span>'
         '<button type="button" data-slide-step="1" aria-label="Next slide">→</button>'
         '<span class="hero-announcement" role="status"></span></div>'
     )

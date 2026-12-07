@@ -113,7 +113,8 @@
 #specifications>.textlink{display:inline-flex;margin-top:1.5rem}
 /* Authentic smaller product details are presented at a considered scale. */
 .ed-hero-image>img[src*="acsr-reel"],.ed-hero-image>img[src*="as-wire-section"],.ed-hero-image>img[src*="spring-forms"],.ed-hero-image>img[src*="drawn-wire-pack"]{object-fit:scale-down;padding:3rem;background:#e9e9e6}
-.hero-slider .hero:not(.hero-application){background-image:linear-gradient(90deg,#080b0dbb,#080b0d10 85%),linear-gradient(0deg,#080b0dc9,transparent 60%),url('/assets/essen/galvanising-factory.webp')}
+.hero-slider .hero:not(.hero-application){background-image:linear-gradient(90deg,#080b0d85,#080b0d08 85%),linear-gradient(0deg,#080b0db0,transparent 65%),url('/assets/sliders/opening-v1.webp')}
+.hero-slider .hero-application{background-image:linear-gradient(90deg,#080b0d85,#080b0d08 85%),linear-gradient(0deg,#080b0db0,transparent 65%),var(--slide-image)}
 .factory::before{background-image:url('/assets/essen/galvanising-hall.webp')}
 .ed-home-applications img{object-fit:cover;object-position:center;opacity:1}
 .ed-home-applications span{color:#fff}

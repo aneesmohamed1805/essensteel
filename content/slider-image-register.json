@@ -1,0 +1,129 @@
+[
+  {
+    "key": "opening",
+    "refs": [
+      "slider-reference/avenue.jpg"
+    ],
+    "prompt": "Reference is RTA's photograph of the Al Khail Avenue Mall access road and bridge project. Recreate this same real infrastructure geometry as an elegant wide landscape architectural photograph at golden hour. Preserve the road curves, bridge deck alignments, span proportions, piers and mall/tower relationship exactly; no new road branches or fanciful structures. Clean completed paving and ordinary sparse traffic instead of construction barriers, with realistic modest car scale. The elevated S-curve and road network are the heroes. Warm low sun skims pale concrete with long soft shadows and a calm hazy UAE skyline. No giant product coil or wire, no dramatic fire sky. Wide 21:9 framing, landscape context and bridge composed through middle/right, lower left visually quiet for website headline.",
+    "asset": "public/assets/sliders/opening-v1.webp",
+    "sha256": "58f601ce777e9e262046a84f3650dceef4523edc74385177352e08a04226e558",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "infra",
+    "refs": [
+      "slider-reference/khaleej.jpg"
+    ],
+    "prompt": "Reference is official photograph of Al Khaleej Street's 570-metre flyover, Al Shindagha package 2E2, not Infinity Bridge. Recreate the recognisable roadway geometry, continuous concrete deck, practical supports, ordinary streetlights and Deira urban context from this photograph. Transform to a carefully framed WIDE 21:9 architectural road photograph with the flyover leading from foreground into the middle distance, retaining realistic road gradients, barriers, lane markings and modest vehicle scale. Mood: just after sunset, soft blue sky, warm amber streetlights and subtle reflections on pale concrete, not neon. Reduce excessive empty sky and empty foreground asphalt with a tasteful wide composition, do not change the route or invent a landmark bridge. Calm beautiful documentary-style photography, no giant steel coils or graphic product inserts. Keep lower left quiet enough for a short website headline.",
+    "asset": "public/assets/sliders/infra-v1.webp",
+    "sha256": "aeaa8d4b459052b22d9be5d8eff1edc5d4a81f54457c3b9c16adce3afd5ff01a",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "construction",
+    "refs": [
+      "slider-reference/downtown.jpg"
+    ],
+    "prompt": "Reference is CSCEC's photograph of the completed Downtown Views II towers. Create a WIDE 21:9 architectural photograph faithfully recreating the three towers' stepped relative heights, white vertical facade fins, blue glazing and rectangular crowns. Preserve their actual architecture and arrangement, do not invent decorative forms, towers or oversized details. Frame all three at middle distance toward centre/right with believable surrounding Dubai streets and low podium context. The magic is light: early morning side light catching white fins, soft blue shadow, quiet pearl-blue sky and very gentle desert haze. Restrained realistic architectural photography, no CGI glass sparkle, no giant wires or construction props, no added text or logos. Leave lower-left composition quieter for website copy.",
+    "asset": "public/assets/sliders/construction-v1.webp",
+    "sha256": "bba5334740ffe24a6b1ee734e05b078ed1ad1d5162f5131761e607321ff4ffba",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "power",
+    "refs": [],
+    "prompt": "Create a striking wide 21:9 natural architectural landscape photograph of an actual-looking UAE overhead electricity transmission corridor, three realistically proportioned lattice towers carrying continuous gently sagging overhead conductors across flat arid land. No wires oversized in foreground, no invented conductor cross-section, no floating cable. Right-hand tower at middle distance, line receding toward hazy horizon, blue hour with a faint warm amber band and a few distant settlement lights. Elegant quiet dusk, clear believable steel lattice and insulators, physically correct connected conductors, no dramatic fantasy landscape, mountains or neon electricity. Open lower-left land gives clean website copy space. No text or logo.",
+    "asset": "public/assets/sliders/power-v1.webp",
+    "sha256": "f2ef77938b3773ad64225c1cbe1d71008967be4211fad03705718f7122375243",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "telecommunications",
+    "refs": [],
+    "prompt": "Create a striking wide 21:9 editorial construction photograph of a tidy real-looking telecom duct installation on the edge of a UAE urban development. Orange conduit runs lead through a shallow neat trench from lower right into middle distance; normal modest diameter, ordinary paving kerbs and realistic soil texture, low-rise buildings and a few palms behind. Soft late-afternoon side light, amber highlights and cool shadows give atmosphere, no dramatic sunset. Focus on the installation context, do not stage a product coil on a table or invent gigantic ducts. No people, labels, logos or text. Simple clear believable composition, subject centre/right, quiet lower left for website copy.",
+    "asset": "public/assets/sliders/telecommunications-v1.webp",
+    "sha256": "53d8bb0985452490122b7dfcdab23e649bf7e1e7f6475e630f52af85d99fab3a",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "other",
+    "refs": [],
+    "prompt": "Create a wide 21:9 editorial landscape photograph of a real-looking galvanised chain-link boundary fence protecting cultivated UAE agricultural land. Realistic slender wire mesh and posts, no heavy cables, no huge coil. Fence starts modestly in the right foreground and recedes diagonally toward a farm grove, fine zinc texture catching sunrise. Mood: beautiful clean dawn light passing through date palms and delicate dust haze, fresh greenery beyond, naturally warm and calm not theatrical orange. Real mesh topology and consistent fence height, no impossible interlacing. Composition leaves darker quiet lower-left farmland for website copy. No people, text, branding or artificial graphic overlays.",
+    "asset": "public/assets/sliders/other-v1.webp",
+    "sha256": "6911d19029c4e8772f3ca825c0041eb7b6e28fee8d8ce70be302fc8b1524cf49",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "manufacturing",
+    "refs": [
+      "rebuild/public/assets/essen/galvanising-factory.webp"
+    ],
+    "prompt": "Use this actual Essen factory photograph as the structural and material truth. Make a striking wide 21:9 industrial editorial image by re-lighting and gently reframing. Preserve every genuine green machine enclosure, spool, cage, staircase, wire texture, safety guard and machinery arrangement. No invented equipment, no giant coils, no molten metal, no sparks. Mood: shafts of soft late-day window light, warm highlights on fine silver wire, naturally dark charcoal shadows, believable working factory, not shiny CGI. Keep green/yellow equipment colours authentic, reduce harsh fluorescent overexposure. Strong depth down the production line, clear crisp actual subject with quiet lower-left area for white headline. No new text or logos.",
+    "asset": "public/assets/sliders/manufacturing-v1.webp",
+    "sha256": "cb3bc18a461c072cfd9788eed04acc551d4096fe3deac7705c4e208eb625dea0",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "bedding",
+    "refs": [],
+    "prompt": "Create a striking wide 21:9 editorial interiors photograph of a beautifully made bed in a believable contemporary bedroom. Normal room and bed proportions, softly rumpled oatmeal linen, warm timber, matte charcoal upholstery, one understated bedside lamp. Late afternoon sunlight through sheer curtains casts soft light and shadow across the quilted mattress and linen, inviting and tactile, no extreme gold cast or HDR gloss. Camera at natural standing height from room entrance, bed centre/right, quiet darker wall/linen left for website copy. No oversized wire coil, no springs, no cutaway, no exposed mattress interior or staged industrial objects. No people, text, logos or branding. Photographic realism and mood from light alone.",
+    "asset": "public/assets/sliders/bedding-v1.webp",
+    "sha256": "b597b6878d4a540d2d421eb27290bc781a8ae889d7d78c10933ed93b7aed05f0",
+    "size": [
+      1817,
+      866
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  },
+  {
+    "key": "rail",
+    "refs": [
+      "slider-reference/etihad-al-bithnah.jpg"
+    ],
+    "prompt": "Use case: lighting-weather / photographic reconstruction. Create a striking panoramic 21:9 website slider image from this genuine Etihad Rail Al Bithnah viaduct reference. Preserve this real bridge's alignment, modest railway deck width, simple horizontal girder construction, regular concrete pier spacing and proportions, and the authentic brown rocky Hajar mountain valley with cultivated green plots and date palms below. Keep the freight train a small realistic part of the scene, entirely on the rails, rather than a large foreground object. No extra viaduct branches, no suspension cables or arches, no overhead electrification equipment that is absent from reference, no wide highway deck, no giant locomotive. Reconstruct crisp credible photographic detail while staying faithful to the reference, remove the location caption and add no text. Mood comes only from beautiful low morning sunlight skimming concrete and rocky ridges, warm soft highlights, cool valley shadows and delicate natural haze; earthy colours, restrained saturation, not a glowing orange fantasy sky. High-end documentary architectural photography from an elevated viewpoint, realistic lens, quiet slightly darker lower-left valley for white website copy. This is a reference-based application visual, not a documentary photograph or a claim of Essen supply to this specific bridge. No logos or watermarks.",
+    "asset": "public/assets/sliders/rail-v1.webp",
+    "sha256": "22142e3d96e7c8fe544b446528eb53472022b98e94b37ce171ae1c24cb0e3071",
+    "size": [
+      1914,
+      822
+    ],
+    "status": "In Review",
+    "scope": "Reference-based image or application visual; not documentary project photography"
+  }
+]
