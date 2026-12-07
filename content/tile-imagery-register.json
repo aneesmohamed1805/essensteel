@@ -196,11 +196,11 @@
   },
   {
     "key": "app-manufacturing",
-    "title": "industrial manufacturing application",
-    "asset": "public/assets/tiles/app-manufacturing-v1.webp",
-    "sha256": "e1ec8e99815bd586a36319d9bea2e7d3a2816d8fbb4316d8806a7202dbe62028",
+    "title": "Downstream manufacturing of nails and wire forms",
+    "asset": "public/assets/tiles/app-manufacturing-v2.webp",
+    "sha256": "dc6b9cec3dde634ac3cf05a84c17ae99b48351bd0ca6412d90ede67678b10b0b",
     "status": "In Review",
-    "provenance": "AI-assisted photographic enhancement from an authentic brochure image; original preserved",
+    "provenance": "Generated downstream application visual, not Essen production machinery",
     "reference": "public/assets/essen/drawing-factory.webp",
     "dimensions": [
       1440,

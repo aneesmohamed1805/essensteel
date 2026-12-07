@@ -1,0 +1,81 @@
+[
+  {
+    "key": "downstream",
+    "refs": [],
+    "prompt": "Use case: photorealistic-natural. Wide 21:9 slider photograph showing a downstream industrial cable manufacturer, NOT Essen's wire mill. A believable medium-wide view across a tidy cable production hall, several normally sized finished black power-cable drums beside guarded enclosed winding equipment, cable runs at credible scale, practical safety guards and modest factory architecture. No exposed cable cross-section, invented intricate mechanism or foreground wire coil. Warm late-afternoon window light falls across matte black cable and silver drum edges, charcoal shadows, photographic reality and inviting industrial depth. No people, logos or text; no implication this is Essen's own plant. Quiet lower-left floor/wall for white website headline.",
+    "asset": "public/assets/sliders/manufacturing-v2.webp",
+    "sha256": "9eb28018b88b7db5c5539f7e8863a212f5eff6133e2e4d25a968e72deb0d1ad8",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "application-manufacturing",
+    "refs": [],
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 website application image showing downstream wire products made by manufacturers who buy steel wire. A grounded documentary-style close photograph of neatly sorted finished steel nails and simple bent-wire hooks in shallow metal trays at a normal production inspection bench. A softly receding industrial workshop in background, no close-up machinery or invented tooling, no oversized coil. Credible small component sizes, consistent nail heads/shanks and ordinary simple wire bends, crisp metallic detail, gentle warm factory daylight and cool natural shadows. No people, text, logo, cutaway or arrows. Photograph should communicate the finished manufacturing application, not Essen's wire-making process.",
+    "asset": "public/assets/tiles/app-manufacturing-v2.webp",
+    "sha256": "dc6b9cec3dde634ac3cf05a84c17ae99b48351bd0ca6412d90ede67678b10b0b",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "about-stock",
+    "refs": [
+      "image-audit/factory.webp"
+    ],
+    "prompt": "Use case: lighting-weather. Refine this genuine Essen factory stock photograph into a landscape 3:2 editorial image. Preserve the exact real coils, fine wire dimensions, green straps, factory structure, enclosures and arrangement. Adjust light and exposure only: soft warm window light, rich controlled silver detail, neutral whites, realistic dark background and clearer depth. No new machinery, no enlarged coils, no added labels or logos, no CGI gloss. Faithful authentic stock photograph with mood from light.",
+    "asset": "public/assets/refresh/about-stock-v1.webp",
+    "sha256": "751c5c2a660c5f048de0cf6209f00c879ab70b06931da30ad825385169ab0898",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "lab",
+    "refs": [
+      "image-audit/lab.webp"
+    ],
+    "prompt": "Use case: lighting-weather. Refine this genuine Essen laboratory tensile-test machine photograph into a landscape 3:2 image. Preserve exact load frame, grips, wire specimen, crosshead, monitor location and existing equipment, do not invent test mechanics. Improve photographic clarity, neutral white balance, gentle side lighting and balanced contrast with crisp silver columns and charcoal equipment. Extend framing only minimally with a plain real lab-wall continuation if needed. Keep existing monitor detail unobtrusive, no new readings, labels, certification seals or logos. No people or new objects, no dramatic glow. Laboratory authenticity is more important than drama.",
+    "status": "Held: retain original laboratory evidence photograph"
+  },
+  {
+    "key": "green-process",
+    "refs": [
+      "rebuild/public/assets/essen/galvanising-factory.webp"
+    ],
+    "prompt": "Use case: lighting-weather. Create an editorial 3:2 image by refining this actual Essen wire processing photograph, preserving every real machine, cage, wire pack, staircase and safety guard. Focus on two processing stations and their fine steel wire, not a huge foreground coil. Soft natural daylight makes silver wire glow gently against the real green and yellow machinery; controlled realistic shadows and a clean industrial atmosphere. Do not invent solar panels, forests, leaves, emissions graphics, wind turbines or new technology. No people, text or logos. Actual manufacturing process context for a resource-efficiency page, not an environmental performance claim.",
+    "asset": "public/assets/refresh/green-process-v1.webp",
+    "sha256": "b9cbd1f6329eea7e95fe732a4bb1ba2929ded004e8328c001886f90324faec0a",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "dispatch",
+    "refs": [
+      "rebuild/public/assets/essen/strand-stock.webp"
+    ],
+    "prompt": "Use case: lighting-weather. Refine this genuine photograph of packaged prestressing strand stock in Essen's factory for a landscape 3:2 editorial image. Preserve original wrapped coil geometry, packing, bindings, timber supports and proportions, do not invent product construction. Improve photographic resolution and natural light: warm high-window highlights on white protective wrapping, soft industrial shadows, material texture clearly visible, neutral whites. No giant foreground coils or dramatic glare, no new machinery, labels or logos. Faithful preparation-for-delivery scene.",
+    "asset": "public/assets/refresh/dispatch-v1.webp",
+    "sha256": "d097d54638bf1660e5d77ca4d470e0b54b249053fc36e7e4e4818c6b619b5ed1",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "markets",
+    "refs": [],
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 editorial photograph of a real-looking modern Gulf container port, viewed from the quay at modest elevated eye level. Container cranes and a cargo vessel at realistic middle distance, straight coherent quay geometry, a few stacked containers, calm blue water and warm late-afternoon haze. No staged steel wire or huge product coil, no branded vessel, no people, no text or logos. Industrial logistics context for an international markets page; not a claim this is an Essen shipment. Beautiful directional sunlight and restrained rich colour, no impossible crane mechanisms or fantastical skyline.",
+    "asset": "public/assets/refresh/markets-v1.webp",
+    "sha256": "48bc83c509e8e82377f75933ac409a30adaef8ee8ac439b22b5a8222af459f6a",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  },
+  {
+    "key": "projects",
+    "refs": [
+      "slider-reference/downtown.jpg"
+    ],
+    "prompt": "Use case: architectural photographic reconstruction. Landscape 3:2 editorial image based on the actual Downtown Views II tower photograph. Faithfully retain the three towers' actual rectangular crowns, stepped relative heights, white vertical fins and blue glazing. Beautiful upward three-quarter architectural view from normal street distance, towers centre/right, no fake added skyscrapers, giant coils, wire overlays or exaggerated perspective. Gentle late-afternoon sun grazes white facade fins, realistic soft shadows and a calm blue sky. No added logos or text. A convincing project-context image with mood from actual architectural light, not a glassy fantasy rendering.",
+    "asset": "public/assets/refresh/projects-v1.webp",
+    "sha256": "aeb7acd935ead7ef0d4bd1e05ce580b91dc2a99f0469493b1b99c033aef7ac6c",
+    "status": "In Review",
+    "scope": "Application visual or assisted photographic refinement; originals retained"
+  }
+]

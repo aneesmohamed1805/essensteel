@@ -66,7 +66,7 @@ def main_navigation():
 def page(path,title,description,body):
     if 'data-design="editorial"' not in body:
         body = place_images(path, body)
-    body = finalise_page(body)
+    body = finalise_page(body,path)
     links = ''.join(link('/'+slug+'/',name) for name,slug in nav)
     main_menu = client_navigation()
     footer_links = link('/about/','About') + links
@@ -147,7 +147,7 @@ def heading(label):
 steps = [('Draw','Reduce wire to the required size.'),('Strand','Form wire into strand where specified.'),('Test','Check against agreed requirements.'),('Prepare','Finish and pack for supply.'),('Supply','Coordinate delivery.')]
 process = '<ol class="steps">'+''.join(f'<li><strong>{name}</strong>{desc}</li>' for name,desc in steps)+'</ol>'
 factory = '<div class="factory"><div class="factory-inner"><div class="wrap"><span class="eyebrow">Green Manufacturing</span><h2>Resource Efficiency<br>in Wire Production</h2><p>Wire drawing, stranding and quality checks support the production of steel wire and strand for a range of applications.</p>'+button('/technology/','Our Manufacturing')+'</div></div></div>'
-hero_applications = [('infra', 'Infrastructure', 'Prestressing strand for concrete bridges, rail structures and civil works.'), ('construction', 'Construction', 'PC strand for precast and post-tensioned concrete construction.'), ('power', 'Power Transmission', 'Steel core wire and strand for ACSR overhead conductors.'), ('telecommunications', 'Telecommunications', 'Steel wire for duct and cable installation applications.'), ('other', 'Agriculture and Fencing', 'Galvanised steel wire for fencing, mesh and crop support.'), ('manufacturing', 'Manufacturing', 'Specialist wire for downstream forming and industrial applications.'), ('bedding', 'Bedding', 'Steel spring wire for mattress component manufacturing.')]
+hero_applications = [('infra', 'Infrastructure', 'Prestressing strand for concrete bridges, rail structures and civil works.'), ('construction', 'Construction', 'PC strand for precast and post-tensioned concrete construction.'), ('power', 'Power Transmission', 'Steel core wire and strand for ACSR overhead conductors.'), ('telecommunications', 'Telecommunications', 'Steel wire for duct and cable installation applications.'), ('other', 'Agriculture and Fencing', 'Galvanised steel wire for fencing, mesh and crop support.'), ('manufacturing', 'Manufacturing', 'Steel wire for cable production, spring forming and other industrial manufacturing.'), ('bedding', 'Bedding', 'Steel spring wire for mattress component manufacturing.')]
 
 def homepage_hero():
     applications = list(hero_applications)
@@ -158,9 +158,10 @@ def homepage_hero():
     slides = [opening]
     for index, (key, title, description) in enumerate(applications, 2):
         destination = 'infra' if key == 'rail' else key
+        image = f'sliders/{key}-v2.webp' if key in ('rail','manufacturing') else f'sliders/{key}-v1.webp'
         slides.append(
             f'<section class="hero hero-slide hero-application" hidden data-slide-title="{escape(title, quote=True)}" '
-            f'data-slide-image="sliders/{key}-v1.webp" aria-label="{index} of {count}">'
+            f'data-slide-image="{image}" aria-label="{index} of {count}">'
             f'<div class="wrap"><span class="eyebrow">Applications</span><h2>{escape(title)}</h2>'
             f'<p>{escape(description)}</p>{button("/sectors/#" + destination, "Explore application")}'
             '</div></section>'

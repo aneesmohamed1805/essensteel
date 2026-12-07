@@ -89,14 +89,14 @@
       "rebuild/public/assets/essen/galvanising-factory.webp"
     ],
     "prompt": "Use this actual Essen factory photograph as the structural and material truth. Make a striking wide 21:9 industrial editorial image by re-lighting and gently reframing. Preserve every genuine green machine enclosure, spool, cage, staircase, wire texture, safety guard and machinery arrangement. No invented equipment, no giant coils, no molten metal, no sparks. Mood: shafts of soft late-day window light, warm highlights on fine silver wire, naturally dark charcoal shadows, believable working factory, not shiny CGI. Keep green/yellow equipment colours authentic, reduce harsh fluorescent overexposure. Strong depth down the production line, clear crisp actual subject with quiet lower-left area for white headline. No new text or logos.",
-    "asset": "public/assets/sliders/manufacturing-v1.webp",
-    "sha256": "cb3bc18a461c072cfd9788eed04acc551d4096fe3deac7705c4e208eb625dea0",
+    "asset": "public/assets/sliders/manufacturing-v2.webp",
+    "sha256": "9eb28018b88b7db5c5539f7e8863a212f5eff6133e2e4d25a968e72deb0d1ad8",
     "size": [
       1817,
       866
     ],
     "status": "In Review",
-    "scope": "Reference-based image or application visual; not documentary project photography"
+    "scope": "Downstream cable manufacturing application, not an Essen factory photograph"
   },
   {
     "key": "bedding",
@@ -116,9 +116,9 @@
     "refs": [
       "slider-reference/etihad-al-bithnah.jpg"
     ],
-    "prompt": "Use case: lighting-weather / photographic reconstruction. Create a striking panoramic 21:9 website slider image from this genuine Etihad Rail Al Bithnah viaduct reference. Preserve this real bridge's alignment, modest railway deck width, simple horizontal girder construction, regular concrete pier spacing and proportions, and the authentic brown rocky Hajar mountain valley with cultivated green plots and date palms below. Keep the freight train a small realistic part of the scene, entirely on the rails, rather than a large foreground object. No extra viaduct branches, no suspension cables or arches, no overhead electrification equipment that is absent from reference, no wide highway deck, no giant locomotive. Reconstruct crisp credible photographic detail while staying faithful to the reference, remove the location caption and add no text. Mood comes only from beautiful low morning sunlight skimming concrete and rocky ridges, warm soft highlights, cool valley shadows and delicate natural haze; earthy colours, restrained saturation, not a glowing orange fantasy sky. High-end documentary architectural photography from an elevated viewpoint, realistic lens, quiet slightly darker lower-left valley for white website copy. This is a reference-based application visual, not a documentary photograph or a claim of Essen supply to this specific bridge. No logos or watermarks.",
-    "asset": "public/assets/sliders/rail-v1.webp",
-    "sha256": "22142e3d96e7c8fe544b446528eb53472022b98e94b37ce171ae1c24cb0e3071",
+    "prompt": "Use case: precise-object-edit, framing only. Tighten this exact Etihad Rail viaduct photograph by zooming in approximately 1.8x around the train and railway bridge in the centre-right. The train and concrete viaduct must become the clearly dominant visual subject. Crop away most of the empty mountain mass and much of the foreground farmland; retain only a thin band of rocky background and some valley floor to establish UAE location. Preserve the existing straight rail alignment, exact real concrete deck/pier geometry and natural rolling stock proportions. Do not move the train off its rails or invent additional tracks, bridge branches or fantasy locomotives. Keep the same low sun, warm concrete highlights, cool shadows, documentary photographic quality and existing geographical context. Panoramic 21:9 website image, not a poster. The bridge should occupy most of the composition, with the grey locomotive and freight wagons clearly more visible, ordinary real train scale relative to deck. No text, logo, diagram, watermark or artificially glowing light.",
+    "asset": "public/assets/sliders/rail-v2.webp",
+    "sha256": "16964cf3fe24ac2aeb5ca09f1b1b5aa60d42d1f6a3a4ee1ca217e69288164f01",
     "size": [
       1914,
       822

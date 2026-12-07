@@ -123,7 +123,7 @@ def main_navigation():
         out+=f'<div class="mega-aside">{label("Talk to Essen Steel")}<h3>Bring the requirement.</h3><p>Share the application, product specification and documents your project needs.</p>{action("/contact/#quote","Discuss your specification")}</div></div></div></details>'
     return out+'<a href="/contact/">Contact</a>'
 
-def finalise_page(body):
+def finalise_page(body,path=''):
     # Align older page imagery with the authentic material supplied this turn.
     for old,new in PHOTO_REPLACEMENTS.items():body=body.replace('/assets/'+old+'.webp','/assets/'+new+'.webp')
     body=re.sub(r'data-slide-image="([^"]+)\.webp"',lambda m:'data-slide-image="'+PHOTO_REPLACEMENTS.get(m[1],m[1])+'.webp"',body)
@@ -186,6 +186,16 @@ def finalise_page(body):
       'The supplied licence expired':'The licence edition expired'
     }.items():body=body.replace(before,after)
     body=re.sub(r'Reduced [Cc]arbon [Ff]ootprints?','Low carbon footprints',body,flags=re.I)
+    refresh = {
+      'about': [('original/about-plant-thumb','refresh/about-stock-v1','Steel wire stock arranged within Essen’s factory')],
+      'technology': [('original/technology-green-side-thumb','refresh/green-process-v1','Steel wire processing stations and safety guards at Essen Steel')],
+      'sustainability': [('original/technology-green-side-thumb','refresh/green-process-v1','Steel wire processing stations and safety guards at Essen Steel')],
+      'partnership': [('essen/wire-dispatch','refresh/dispatch-v1','Wrapped strand stock prepared for handling and delivery')],
+      'markets': [('essen/wire-dispatch','refresh/markets-v1','Container port logistics supporting international supply')],
+      'projects': [('essen/strand-coil','refresh/projects-v1','Architectural context based on Downtown Views II')],
+    }
+    for old,new,alt in refresh.get(path,[]):
+        body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)
     return body
 
 def strip_link_arrows(html):

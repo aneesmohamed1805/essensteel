@@ -17,12 +17,12 @@ ALTS = {
     'app-power': 'Overhead transmission towers and conductors across an open landscape',
     'app-telecommunications': 'Orange cable ducts along an organised urban installation route',
     'app-other': 'Tomato plants supported by fine trellis wires inside a greenhouse',
-    'app-manufacturing': 'Wire reels alongside enclosed industrial processing equipment',
+    'app-manufacturing': 'Finished nails and wire forms in a downstream manufacturing workshop',
     'app-bedding': 'An inviting finished bed with warm lighting and textured linen',
 }
 
 def tile_asset(key):
-    return 'tiles/' + key + '-v1'
+    return 'tiles/' + key + ('-v2' if key == 'app-manufacturing' else '-v1')
 
 def tile_alt(key):
     return ALTS[key]
