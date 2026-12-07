@@ -21,7 +21,22 @@
  const restore=()=>{canvas.hidden=true;fallback.hidden=false;};
  function initialise(){
   canvas.hidden=false;
-  const map=new google.maps.Map(canvas,{center:position,zoom:15,styles,gestureHandling:'cooperative',mapTypeControl:false,streetViewControl:false,fullscreenControl:true,keyboardShortcuts:true,backgroundColor:'#e8e6e0'});
+  const map=new google.maps.Map(canvas,{center:position,zoom:15,styles,gestureHandling:'cooperative',mapTypeControl:false,streetViewControl:false,fullscreenControl:true,zoomControl:false,cameraControl:false,keyboardShortcuts:true,backgroundColor:'#e8e6e0'});
+  const traffic=new google.maps.TrafficLayer();
+  const toolbar=document.createElement('div');
+  toolbar.className='essen-map-controls';
+  toolbar.setAttribute('role','group');toolbar.setAttribute('aria-label','Map controls');
+  function control(label,action,toggle=false){
+   const button=document.createElement('button');button.type='button';button.textContent=label;
+   if(toggle)button.setAttribute('aria-pressed','false');
+   button.addEventListener('click',()=>action(button));toolbar.append(button);return button;
+  }
+  control('+',()=>map.setZoom(Math.min(20,(map.getZoom()||15)+1))).setAttribute('aria-label','Zoom in');
+  control('−',()=>map.setZoom(Math.max(3,(map.getZoom()||15)-1))).setAttribute('aria-label','Zoom out');
+  control('Traffic',button=>{const enabled=!traffic.getMap();traffic.setMap(enabled?map:null);button.setAttribute('aria-pressed',String(enabled));},true);
+  const satellite=control('Satellite',button=>{const enabled=map.getMapTypeId()!=='satellite';map.setMapTypeId(enabled?'satellite':'roadmap');button.setAttribute('aria-pressed',String(enabled));},true);
+  control('Reset',()=>{map.setCenter(position);map.setZoom(15);map.setMapTypeId('roadmap');satellite.setAttribute('aria-pressed','false');});
+  map.controls[google.maps.ControlPosition.TOP_LEFT].push(toolbar);
   const content=document.createElement('div');
   content.className='essen-map-info';
   const title=document.createElement('strong');title.textContent='Essen Steel Industry LLC';
