@@ -24,4 +24,13 @@ Company photographs are historical supplied sources. Their visible inventory is 
 
 ## Validation
 
-Static checks passed for all 43 pages, 28 document records, 9 brochure registration routes, 19 ungated PDF documents, image references, links, anchors, metadata and staging robots. Automated body-image checks found no duplicate image paths after correction. Desktop and mobile review of the deployed imagery is performed separately before the task is marked complete. No production website or DNS changes are included.
+Static checks passed for all 43 pages, 28 document records, 9 brochure registration routes, 19 ungated PDF documents, image references, links, anchors, metadata and staging robots. Automated body-image checks found no duplicate image paths after correction. Desktop and mobile checks passed on the deployed review site: sharp ACSR detail image, responsive specification layout without horizontal overflow, distinct menu photographs, authentic manufacturing hero and the original green-manufacturing background. Cloudflare Pages deployment succeeded. No production website or DNS changes are included.
+
+## Source records
+
+- [Complete image inventory](image-audit-inventory.json)
+- [Company photograph sources and hashes](company-imagery-register.json)
+- [Product-detail references, saved assets and enhancement prompts](product-detail-imagery-register.json)
+- [Bridge and contextual visual prompts](polished-imagery-register.json)
+
+Product enhancements used the built-in image-generation tool; company facility scenes use direct source photos with pixel-preserving display styling.
