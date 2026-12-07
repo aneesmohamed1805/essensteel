@@ -117,13 +117,13 @@ def main_navigation():
       ('Projects','Start with the<br>project requirement.','Connect the application, material specification and delivery programme.','/projects/','Explore projects',[('Project Enquiries','/projects/'),('Global Map','/projects/#markets'),('Applications','/sectors/'),('LRPC Strand','/products/pc/')],[('essen/strand-coil','Prestressing requirements','/products/pc/','Discuss strand construction, grade and evidence.'),('essen/wire-dispatch','Planning supply','/partnership/','Consider packing, handling and staged receipt.')]),
       ('News & Insights','Knowledge.<br>Company updates.','Technical reading, company news and ways to connect with the Essen team.','/news/','News & insights',[('Company News','/news/'),('Events','/events/'),('Insights','/insights/'),('LinkedIn',LINKEDIN)],[('essen/strand-production','Understanding PC Strand','/insights/pc-strand/','How the strand works in concrete construction.'),('essen/process-monitoring','Mill Test Reports','/insights/mill-test-report/','Connect the material identifier with its results.')])]
     menu_images={
-      'Corporate':['company/exterior-v1','company/meeting-v1'],
+      'Corporate':['company/exterior-v2','company/meeting-v1'],
       'Products':['documents/lrpc-brochure','refresh/markets-v1'],
       'Applications':['polish/bridge-infra-v1','sliders/power-v1'],
-      'Manufacturing':['company/hall-v1','documents/iso-50001'],
-      'Innovation':['company/production-v1','company/green-v1'],
-      'Projects':['polish/bridge-pc-v1','company/stock-v1'],
-      'News & Insights':['polish/strand-v1','polish/documentation-v1'],
+      'Manufacturing':['company/hall-v2','documents/iso-50001'],
+      'Innovation':['company/production-v2','company/green-v2'],
+      'Projects':['polish/bridge-pc-v1','company/stock-v2'],
+      'News & Insights':['company/strand-v2','polish/documentation-v1'],
     }
     out=''
     for title,h,desc,url,cta,links,cards in groups:
@@ -203,9 +203,9 @@ def finalise_page(body,path=''):
       'partnership': [('essen/wire-dispatch','refresh/dispatch-v1','Wrapped strand stock prepared for handling and delivery')],
       'markets': [('essen/wire-dispatch','refresh/markets-v1','Container port logistics supporting international supply')],
       'projects': [('essen/strand-coil','refresh/projects-v1','Architectural context based on Downtown Views II')],
-      'innovation': [('essen/process-monitoring','company/production-v1','Wire take-up stations and coils at Essen Steel')],
+      'innovation': [('essen/process-monitoring','company/production-v2','Wire take-up stations and coils at Essen Steel')],
       'sectors': [('essen/strand-production','sliders/rail-v2','A freight train crossing a concrete railway viaduct in the UAE')],
-      'insights/pc-strand': [('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment')],
+      'insights/pc-strand': [('essen/strand-production','company/strand-v2','Prestressing strand in the manufacturing environment')],
       'insights/mill-test-report': [('original/standards-testing-facility-thumb-c','polish/documentation-v1','Inspection paperwork with steel wire and measurement tools')],
 
     }
@@ -213,17 +213,17 @@ def finalise_page(body,path=''):
         body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)
     # Company scenes use real photographs supplied in the December image folder.
     company = {
-      'about':[('refresh/about-stock-v1','company/exterior-v1','Essen Steel factory exterior and entrance')],
-      'technology':[('original/technology-e-phos-thumb-a','company/hall-v1','Production equipment and clear aisles inside Essen Steel'),('refresh/green-process-v1','company/green-v1','Surface-treatment equipment within Essen Steel’s factory')],
-      'sustainability':[('refresh/green-process-v1','company/green-v1','Surface-treatment equipment within Essen Steel’s factory'),('essen/galvanising-hall','company/hall-v1','Essen Steel manufacturing hall')],
-      'partnership':[('refresh/dispatch-v1','company/packed-v1','Wrapped strand coils prepared for delivery'),('essen/digital-control','company/meeting-v1','A technical meeting at Essen Steel'),('essen/strand-stock','company/stock-v1','Wire stock arranged inside Essen Steel')],
-      'contact':[('essen/wire-dispatch','company/exterior-v1','Essen Steel factory and office entrance')],
+      'about':[('refresh/about-stock-v1','company/exterior-v2','Essen Steel factory exterior and entrance')],
+      'technology':[('original/technology-e-phos-thumb-a','company/hall-v2','Production equipment and clear aisles inside Essen Steel'),('refresh/green-process-v1','company/green-v2','Surface-treatment equipment within Essen Steel’s factory')],
+      'sustainability':[('refresh/green-process-v1','company/green-v2','Surface-treatment equipment within Essen Steel’s factory'),('essen/galvanising-hall','company/hall-v2','Essen Steel manufacturing hall')],
+      'partnership':[('refresh/dispatch-v1','company/packed-v1','Wrapped strand coils prepared for delivery'),('essen/digital-control','company/meeting-v1','A technical meeting at Essen Steel'),('essen/strand-stock','company/stock-v2','Wire stock arranged inside Essen Steel')],
+      'contact':[('essen/wire-dispatch','company/exterior-v2','Essen Steel factory and office entrance')],
       'innovation':[('essen/digital-control','company/meeting-v1','A cross-functional meeting at Essen Steel')],
-      'standards':[('original/standards-testing-facility-thumb-a','company/laboratory-v1','Testing apparatus in Essen Steel’s laboratory')],
+      'standards':[('original/standards-testing-facility-thumb-a','company/laboratory-v2','Testing apparatus in Essen Steel’s laboratory')],
       'events':[('essen/drawing-factory','company/meeting-v1','A meeting with the Essen Steel team')],
-      'news':[('essen/digital-control','company/exterior-v1','Essen Steel factory exterior'),('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
-      'insights':[('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
-      '':[('essen/strand-packing','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+      'news':[('essen/digital-control','company/exterior-v2','Essen Steel factory exterior'),('essen/strand-production','company/strand-v2','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+      'insights':[('essen/strand-production','company/strand-v2','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+      '':[('essen/strand-packing','company/strand-v2','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
     }
     for old,new,alt in company.get(path,[]):
         body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)

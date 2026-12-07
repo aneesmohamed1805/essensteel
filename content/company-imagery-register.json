@@ -5,10 +5,11 @@
     "file": "20190401_155411.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual factory exterior, architecture, signage, roads and site layout. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/exterior-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "2d84db0b851a11cecc9951e3c9f7c689a9175576b19c9a7f797bd6ddca88f9ab"
+    "sha256": "2d84db0b851a11cecc9951e3c9f7c689a9175576b19c9a7f797bd6ddca88f9ab",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
   },
   {
     "key": "production",
@@ -16,10 +17,11 @@
     "file": "20200203_174422.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual wire take-up stations, coils and their sizes, blue machinery, guards and equipment geometry. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/production-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "8200ebdb6f6c445fcd02794497f228c4cdea20f71dd05354b43e12e102e01ea3"
+    "sha256": "8200ebdb6f6c445fcd02794497f228c4cdea20f71dd05354b43e12e102e01ea3",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
   },
   {
     "key": "hall",
@@ -27,10 +29,11 @@
     "file": "20200312_162937.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual factory hall, roof structure, machinery layout, blue guarded equipment and clear aisles. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/hall-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "d89db6dcba825301de2bb8e130f5d690a90af1e29a3767d847adbc8f0a5f9366"
+    "sha256": "d89db6dcba825301de2bb8e130f5d690a90af1e29a3767d847adbc8f0a5f9366",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
   },
   {
     "key": "green",
@@ -38,10 +41,11 @@
     "file": "20200101_151531.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual surface-treatment production equipment, tanks, pipes and factory structure. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/green-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "1f2293d92545b5a2b1ab4b7d2d3c1d457ea76bf3479b6068e5897d264bfdd89a"
+    "sha256": "1f2293d92545b5a2b1ab4b7d2d3c1d457ea76bf3479b6068e5897d264bfdd89a",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
   },
   {
     "key": "stock",
@@ -49,10 +53,11 @@
     "file": "IMG_20191019_102339.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual rows of wire stock coils, sizes, packing straps, crane and factory layout. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/stock-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "105e15e6473dbd1de23a93555fdd9f385af7576760ecf79079038931432090ab"
+    "sha256": "105e15e6473dbd1de23a93555fdd9f385af7576760ecf79079038931432090ab",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
   },
   {
     "key": "laboratory",
@@ -60,9 +65,73 @@
     "file": "IMG_20190704_143840.jpg",
     "prompt": "Use case: lighting-weather. Refine this real Essen Steel photograph for a polished industrial website, landscape 3:2. Preserve the actual laboratory tensile-test apparatus, frames, specimen, room and desk layout; do not add or alter logos or readable screen contents. Keep the same scene and camera perspective; no invention, substitution or extra machines. Improve photographic clarity, exposure, white balance and subtle natural directional light. Restrained warm highlights, neutral steel, cooler shadows and realistic contrast consistent with high-end industrial editorial photography. Not a CGI render, no dramatic haze, no orange colour cast, no excessive smoothing. No added text, badges or watermarks. Preserve all existing identity and physical construction faithfully.",
     "asset": "public/assets/company/laboratory-v1.webp",
-    "status": "In Review",
+    "status": "Held \u2014 not used",
     "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
     "scope": "Photographic lighting refinement of historical client source; preserve equipment and identity.",
-    "sha256": "4348ab8c6513adffa53229884481afe4324b699d81b476b29159c7ad84a94310"
+    "sha256": "4348ab8c6513adffa53229884481afe4324b699d81b476b29159c7ad84a94310",
+    "reason": "User requires original factory scale and inventory; generative refinements are not used in site pages."
+  },
+  {
+    "key": "exterior",
+    "sourceFile": "20190401_155411.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/exterior-v2.webp",
+    "sha256": "64ca8e0e00236717ed6f7ceb59985db7fb4a4471af2e0d2d512200e3f20a5f8a",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "production",
+    "sourceFile": "20200203_174422.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/production-v2.webp",
+    "sha256": "7ce644b897248f0a391567021db6b19144eaf0fbd62b21093fe89f531048f89e",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "hall",
+    "sourceFile": "20200312_162937.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/hall-v2.webp",
+    "sha256": "2ef3edfe5956bda68ea17a50a67f4bf579ac970c83ece4109381d9a858a7b74c",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "green",
+    "sourceFile": "20200101_151531.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/green-v2.webp",
+    "sha256": "ed3c497282a01f20b4263582bcda6e33c282fb79ce1cf1ac2337d471d9e83945",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "stock",
+    "sourceFile": "IMG_20191019_102339.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/stock-v2.webp",
+    "sha256": "b71a3175a093e73b66d5d4fafcde673fafe5fba07169a6d991ad6561738a899e",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "laboratory",
+    "sourceFile": "IMG_20190704_143840.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/laboratory-v2.webp",
+    "sha256": "7de2ecf7f0930bbdc66b776e46ba9ba437ae7e298453a84afa5ec5c80e1cc1e0",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "strand",
+    "sourceFile": "IMG_20190723_163355.jpg",
+    "sourceFolder": "/Projects/2021/Essen Steel/Client Inputs/Images",
+    "asset": "public/assets/company/strand-v2.webp",
+    "sha256": "1bbbbd6324e0b0009670eb8c361d7b6a9b9707283bdeec9464f1b25b44fbcaf2",
+    "status": "Implemented",
+    "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
   }
 ]

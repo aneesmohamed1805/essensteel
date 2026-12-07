@@ -28,7 +28,7 @@ def tile_alt(key):
     return ALTS[key]
 
 OVERRIDES = {
- 'as-wire':'tiles/app-power-v1','cable-armouring':'company/production-v1','submarine-armouring':'company/stock-v1',
+ 'as-wire':'tiles/app-power-v1','cable-armouring':'company/production-v2','submarine-armouring':'company/stock-v2',
  'pc':'polish/bridge-pc-v1', 'app-infra':'polish/bridge-infra-v1',
  'acsr':'sliders/power-v1', 'galv':'sliders/other-v1',
  'duct':'sliders/telecommunications-v1', 'special':'tiles/app-manufacturing-v2',
