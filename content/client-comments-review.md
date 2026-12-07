@@ -105,4 +105,17 @@ On successful delivery, an HMAC-signed URL permits access to that specific broch
 
 ## Verification
 
-Implementation verification is recorded after the deployed review checks. Content approval, current issuer status, missing inputs and production authorisation remain separate decisions.
+Implementation checks completed on the deployed review edition:
+
+- Cloudflare Pages deployment succeeded, including Pages Functions.
+- Static validation passed on 43 generated pages: one H1, titles/descriptions, staging robots, internal routes and anchors, image references, 28 indexed records, nine brochure registration routes and nineteen direct certificate/policy PDF routes.
+- Registration unit tests passed with mocked delivery: origin validation, required fields, brochure ID allowlist, international mobile format, honeypot, missing service, successful send, failed send, document-specific HMAC access, expiry/tampering and ungated certificate access. No live test messages sent.
+- The deployed GET API route returned its method-use message. A direct unsigned LRPC PDF request redirected to its registration page, verifying deployed middleware.
+- Desktop review inspected the authentic factory homepage hero, Corporate mega menu, About and seven values, Products world map, Document Centre filters, registration form, Policies and full-colour footer.
+- Document filtering returned 28 records overall, five management-system records and one ISO 50001 result. The registration form has exactly the requested five business fields, plus a hidden honeypot.
+- Asia map selection highlighted the geographical region and updated its caption. The Projects map renders with the factory-origin context; no individual case-study pins invented.
+- At 390px viewport, About, registration, Projects and Certifications showed no horizontal document overflow. The mobile Manufacturing mega menu was inspected, and Escape closed the open panel.
+- Sixteen certificate/environment/authority records are indexed on Certifications. Green Manufacturing contains three distinct environmental verification statements.
+- Final copy refinement removes internal provenance phrasing from public copy while preserving source, scope and limitations in the records.
+
+Content approval, current issuer status, live Mailgun delivery, missing inputs and production authorisation remain separate decisions.

@@ -56,7 +56,7 @@ PHOTO_REPLACEMENTS={
  'contact-editorial':'essen/galvanising-factory','slot-matching-0':'essen/wire-dispatch','original/about-vision-thumb':'essen/galvanising-hall',
  'green-overview':'original/technology-green-side-thumb','green-home':'essen/galvanising-hall',
  'hero-real-opening':'essen/galvanising-factory','hero-real-infra':'essen/strand-production','hero-real-construction':'essen/pc-wire-coils','hero-real-manufacturing':'essen/drawing-factory','hero-power':'essen/acsr-core','hero-telecommunications':'essen/cable-wire-stock','hero-other':'essen/galvanised-coils','hero-bedding':'essen/spring-forms',
- 'insights/home-pc-strand':'essen/strand-coil','insights/index-pc-strand':'essen/strand-production','insights/home-mill-test-report':'original/standards-testing-facility-thumb-b','insights/index-mill-test-report':'original/standards-testing-facility-thumb-b'}
+ 'insights/home-pc-strand':'essen/strand-packing','insights/index-pc-strand':'essen/strand-production','insights/home-mill-test-report':'original/standards-testing-facility-thumb-b','insights/index-mill-test-report':'original/standards-testing-facility-thumb-b'}
 
 def catalogue_card(d):
     brochure=d['category']=='brochures'
@@ -64,6 +64,9 @@ def catalogue_card(d):
     title=d['title'];date=d.get('valid_until');status=d.get('status','Published edition')
     if date and date<datetime.now(ZoneInfo('Asia/Dubai')).date().isoformat():status='Renewal required'
     note=d.get('note','');scope=d.get('scope','')
+    if d['category']=='environmental':
+        status='Verification statement'
+        note='Dated 30 December 2024, with stated validity until 29 December 2029 if the production system is unchanged. Read with the corresponding complete EPD and life-cycle assessment calculations, as required by the statement.'
     if id=='company-brochure':
         title='Company Brochure';scope='40 pages · company and product range';note='Company profile and product range. Confirm current technical information and documents for your enquiry.'
     cta='Register to download' if brochure else 'Download PDF'
@@ -159,6 +162,26 @@ def finalise_page(body):
         if 'href="/brochures/' in tag:tag=tag.replace(' download','').replace(' target="_blank"','')
         return tag
     body=re.sub(r'<a\b[^>]*>',clean_anchor,body)
+    # Keep provenance in the review register; public language speaks as Essen.
+    for before,after in {
+      'Client-supplied product literature.':'Product literature.',
+      'Supplied edition':'Published edition',
+      'the supplied product literature':'the product literature',
+      'The supplied product literature':'The product literature',
+      'The supplied literature':'The product literature',
+      'the supplied literature':'the product literature',
+      'Essen’s workshop and strategy describe product development in collaboration with customers.':'Essen’s collaborative approach brings product development into the customer conversation.',
+      'the supplied documents':'the documents',
+      'This supplied edition has expired':'This edition has expired',
+      'Supplied licence expired':'This licence expired',
+      'The supplied ICIS statements':'The ICIS verification statements',
+      'Those supporting calculations have not yet been supplied. The statements do not, by themselves, establish a low carbon footprint or a comparison with another product.':'Request the complete EPD and calculations to assess the result, declared unit and life-cycle scope. The statements alone do not establish a comparative carbon footprint.',
+      'which have not been supplied.':'required to assess the full product result.',
+      'Low carbon footprints':'Low Carbon Footprints',
+      'The map identifies geographical regions and Essen’s manufacturing base; it does not plot individual project sites.':'Essen’s manufacturing base and geographical market regions.',
+      'The supplied ISO 50001:2018 certificate':'The ISO 50001:2018 certificate',
+      'The supplied licence expired':'The licence edition expired'
+    }.items():body=body.replace(before,after)
     body=re.sub(r'Reduced [Cc]arbon [Ff]ootprints?','Low carbon footprints',body,flags=re.I)
     return body
 
