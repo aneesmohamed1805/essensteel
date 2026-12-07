@@ -1,0 +1,262 @@
+[
+  {
+    "id": "company-brochure",
+    "title": "Company brochure",
+    "category": "brochures",
+    "source": "https://www.essensteel.com/wp-content/uploads/2024/05/Essen-Corporate-Brochure_11.pdf",
+    "legacy": "/wp-content/uploads/2024/05/Essen-Corporate-Brochure_11.pdf",
+    "destination": "public/documents/company-brochure.pdf",
+    "scope": "40 pages \u00b7 company and product range",
+    "note": "Brochure hosted since May 2024. Contains historic capacity and certification references.",
+    "bytes": 5405617,
+    "sha256": "2f1d82673134595fe860c28a3fee437f2f0d37356c524df99aefc29b87f7e9c1",
+    "pages": 40
+  },
+  {
+    "id": "lrpc-brochure",
+    "title": "LRPC strand brochure",
+    "category": "brochures",
+    "source": "https://www.essensteel.com/wp-content/uploads/2024/05/Essen_LRPC-Brochure-Approved-31-aug-2021.pdf",
+    "legacy": "/wp-content/uploads/2024/05/Essen_LRPC-Brochure-Approved-31-aug-2021.pdf",
+    "destination": "public/documents/lrpc-brochure.pdf",
+    "scope": "16 pages \u00b7 prestressing strand",
+    "note": "Filename identifies an approved edition dated 31 August 2021. Confirm specifications for the order.",
+    "bytes": 3490166,
+    "sha256": "8f51e20c034bb639222b897230584930689459bdae16255b1c12e4c28c4af92c",
+    "pages": 16
+  },
+  {
+    "id": "quality-policy",
+    "title": "Quality Policy",
+    "category": "policies",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/QUALITY-POLICY-ESSEN-FINAL.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/QUALITY-POLICY-ESSEN-FINAL.pdf",
+    "destination": "public/documents/quality-policy.pdf",
+    "scope": "Quality management",
+    "note": "Published policy copy. Confirm latest controlled revision with Essen.",
+    "bytes": 672280,
+    "sha256": "6b7c937280f99b9f0d33ada3a5f3e3848509b5f40659693ee7927561d16f5a15",
+    "pages": 1
+  },
+  {
+    "id": "ehs-policy",
+    "title": "Environment, Health & Safety Policy",
+    "category": "policies",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/EHS-POLICY-ESSEN-FINAL-2019.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/EHS-POLICY-ESSEN-FINAL-2019.pdf",
+    "destination": "public/documents/ehs-policy.pdf",
+    "scope": "Environment and workplace safety",
+    "note": "Filename identifies 2019. Confirm latest controlled revision with Essen.",
+    "bytes": 745406,
+    "sha256": "3a7fb486525695f26135f788e1fea4a7ab665bccda2a5ad017d7c7c75f02a28d",
+    "pages": 1
+  },
+  {
+    "id": "energy-policy",
+    "title": "Energy Policy",
+    "category": "policies",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/Energy-Policy-2024.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/Energy-Policy-2024.pdf",
+    "destination": "public/documents/energy-policy.pdf",
+    "scope": "Energy management",
+    "note": "Filename identifies 2024. Confirm latest controlled revision with Essen.",
+    "bytes": 522126,
+    "sha256": "8af4ab353387dba7f234a9219b3fce3b0528ef77ee13f431e1bf0a7e4b74e0fb",
+    "pages": 1
+  },
+  {
+    "id": "dcl-astm",
+    "title": "DCL \u00b7 ASTM A416/A416M:17a",
+    "category": "product-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020721-2021-Signed-15.70-INCLUDED-ASTM-A416.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020721-2021-Signed-15.70-INCLUDED-ASTM-A416.pdf",
+    "destination": "public/documents/dcl-astm.pdf",
+    "scope": "CL19020721 \u00b7 low-relaxation seven-wire strand",
+    "note": "Historical certificate \u00b7 expired 26 November 2021. Issuer: Dubai Central Laboratory, Dubai Municipality.",
+    "bytes": 1222590,
+    "sha256": "422eb3b404842ab823744e53834f8ea62e8fd0023fbf2da89532ea8c895b44f9",
+    "pages": 2
+  },
+  {
+    "id": "dcl-bs",
+    "title": "DCL \u00b7 BS 5896:1980 Amd. 1",
+    "category": "product-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020722-2021-15.7-INCLUDED-BS-5896-1980-AMD1.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020722-2021-15.7-INCLUDED-BS-5896-1980-AMD1.pdf",
+    "destination": "public/documents/dcl-bs.pdf",
+    "scope": "CL19020722 \u00b7 prestressing strand",
+    "note": "Historical certificate \u00b7 expired 26 November 2021. Issuer: Dubai Central Laboratory, Dubai Municipality.",
+    "bytes": 1226037,
+    "sha256": "a20a259f625ab9ff1d48898fdbf89f584feeaba556acaa24e580db23b7749efa",
+    "pages": 3
+  },
+  {
+    "id": "iso-9001",
+    "title": "ISO 9001:2015",
+    "category": "management-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-9001-2015.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-9001-2015.pdf",
+    "destination": "public/documents/iso-9001.pdf",
+    "scope": "Quality management \u00b7 T\u00dcV S\u00dcD",
+    "note": "Historical certificate \u00b7 expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document.",
+    "bytes": 288642,
+    "sha256": "3866a874c0c91c629ffe9e5f4c138e0e8f521a184e4ee1bb6816f0693385e80a",
+    "pages": 1
+  },
+  {
+    "id": "iso-14001",
+    "title": "ISO 14001:2015",
+    "category": "management-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-14001-2015.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-14001-2015.pdf",
+    "destination": "public/documents/iso-14001.pdf",
+    "scope": "Environmental management \u00b7 T\u00dcV S\u00dcD",
+    "note": "Historical certificate \u00b7 expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document.",
+    "bytes": 288786,
+    "sha256": "e60b905658483aa909258cfa1721cc354c63827ddfc99670c4c5ce0e16809c3e",
+    "pages": 1
+  },
+  {
+    "id": "iso-45001",
+    "title": "ISO 45001:2018",
+    "category": "management-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-45001-2018.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-45001-2018.pdf",
+    "destination": "public/documents/iso-45001.pdf",
+    "scope": "Occupational health and safety \u00b7 T\u00dcV S\u00dcD",
+    "note": "Historical certificate \u00b7 expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document.",
+    "bytes": 293495,
+    "sha256": "0a79b4adb4635b57a4620b8a5c8d47a5f495f36b0f5addccb97087eb0b22eaf0",
+    "pages": 1
+  },
+  {
+    "id": "uk-cares",
+    "title": "UK CARES approval pack",
+    "category": "product-certificates",
+    "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/UK-CARES.pdf",
+    "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/UK-CARES.pdf",
+    "destination": "public/documents/uk-cares.pdf",
+    "scope": "Product conformity and quality management",
+    "note": "Historical pack \u00b7 product approval expired 31 December 2021; management-system approval expired 12 January 2024. Issuer: UK CARES.",
+    "bytes": 477671,
+    "sha256": "602bb58d6d0436a66b8d14f6559c07aadb1eadaf03a880641efa5cf4ee46665d",
+    "pages": 3
+  },
+  {
+    "id": "about-vision-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-vision-thumb.webp",
+    "destination": "public/assets/original/about-vision-thumb.webp",
+    "bytes": 73820,
+    "sha256": "c33ac725e81d97d96e02e40035b2ed78684963c3896dcc3b7f101a34f9eb4d74",
+    "width": 1200,
+    "height": 877
+  },
+  {
+    "id": "about-plant-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-plant-thumb.webp",
+    "destination": "public/assets/original/about-plant-thumb.webp",
+    "bytes": 131314,
+    "sha256": "4ebe578a79f538af7e2eedc3f3879b533945240ae9ad15fb6c6a766dca1fc015",
+    "width": 1160,
+    "height": 520
+  },
+  {
+    "id": "about-people-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-people-thumb.webp",
+    "destination": "public/assets/original/about-people-thumb.webp",
+    "bytes": 27350,
+    "sha256": "5a62e7e1126587c9498ae58d924cbdc1f888dd0dc7b17e7904c96e7749f45d2b",
+    "width": 590,
+    "height": 400
+  },
+  {
+    "id": "technology-e-phos-thumb-a",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-e-phos-thumb-a.webp",
+    "destination": "public/assets/original/technology-e-phos-thumb-a.webp",
+    "bytes": 113874,
+    "sha256": "21cf45477321321350bfca7a4574a5139c3ac02f69d33c6fbe654ce87b80aabf",
+    "width": 600,
+    "height": 700
+  },
+  {
+    "id": "technology-e-phos-thumb-b",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-e-phos-thumb-b.webp",
+    "destination": "public/assets/original/technology-e-phos-thumb-b.webp",
+    "bytes": 44860,
+    "sha256": "5804857bdff360e1d446a02c5a79638ee439d1a8fb5316d45eb757b74c7c1c85",
+    "width": 600,
+    "height": 700
+  },
+  {
+    "id": "technology-green-side-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-green-side-thumb.webp",
+    "destination": "public/assets/original/technology-green-side-thumb.webp",
+    "bytes": 60270,
+    "sha256": "f8859679fa0321f1af45c11ff0be3859ceee999d407a7861bd763ceead87034e",
+    "width": 600,
+    "height": 1000
+  },
+  {
+    "id": "technology-safety-first-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-safety-first-thumb.webp",
+    "destination": "public/assets/original/technology-safety-first-thumb.webp",
+    "bytes": 24402,
+    "sha256": "51260f616efe4c382aaaf0fd732248c9f219418c398bf93f6ea280ecfaa32509",
+    "width": 590,
+    "height": 400
+  },
+  {
+    "id": "technology-low-relaxation-line-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-low-relaxation-line-thumb.webp",
+    "destination": "public/assets/original/technology-low-relaxation-line-thumb.webp",
+    "bytes": 36496,
+    "sha256": "97b97e7ce241f5f4929e575057c4cdcb302175d0bfca4c231a731950c09f9176",
+    "width": 490,
+    "height": 380
+  },
+  {
+    "id": "technology-aluminimum-cladding-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-aluminimum-cladding-thumb.webp",
+    "destination": "public/assets/original/technology-aluminimum-cladding-thumb.webp",
+    "bytes": 22994,
+    "sha256": "fc772f84b040e8a645317564f5e4029374e7b9fb92d9c038e576c1b2846bbbda",
+    "width": 490,
+    "height": 380
+  },
+  {
+    "id": "technology-stranding-line-thumb",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-stranding-line-thumb.webp",
+    "destination": "public/assets/original/technology-stranding-line-thumb.webp",
+    "bytes": 21798,
+    "sha256": "64b89bae89abbe95d40e0ce5966f8b0a0aacd789cfd6a7bce7587ea404f9ee43",
+    "width": 490,
+    "height": 380
+  },
+  {
+    "id": "standards-testing-facility-thumb-a",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-a.webp",
+    "destination": "public/assets/original/standards-testing-facility-thumb-a.webp",
+    "bytes": 14512,
+    "sha256": "b453fe80442da757661013709e613208cee73e9348868b66abd15c20da2639fd",
+    "width": 600,
+    "height": 700
+  },
+  {
+    "id": "standards-testing-facility-thumb-b",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-b.webp",
+    "destination": "public/assets/original/standards-testing-facility-thumb-b.webp",
+    "bytes": 24750,
+    "sha256": "fb9119a03d0cd49732b6e74ef4c644c7676595dc895492f5508c81ff0e04678f",
+    "width": 600,
+    "height": 700
+  },
+  {
+    "id": "standards-testing-facility-thumb-c",
+    "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-c.webp",
+    "destination": "public/assets/original/standards-testing-facility-thumb-c.webp",
+    "bytes": 15892,
+    "sha256": "0f2327c1084b350a4c3d057f48156f44fadbeec9131ac039f534c1706cfaeae3",
+    "width": 600,
+    "height": 700
+  }
+]
