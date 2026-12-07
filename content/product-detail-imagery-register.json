@@ -1,0 +1,34 @@
+[
+  {
+    "key": "acsr-detail",
+    "prompt": "Use case: precise-object-edit. Asset: website specification product photograph, landscape 3:2. Transform the low-resolution brochure cut-out into a crisp, high-end product photograph of this SAME wooden drum of silver steel core wire. Preserve drum proportions, flange holes, hub and wire winding. One drum only, no added stock. Three-quarter view, whole drum visible, subtle charcoal workshop backdrop, soft warm raking light on the wire and realistic wood texture, understated cool shadows. Remove the jagged white cut-out edge and paper-background artefacts. Keep the real component, not a complete aluminium conductor. No exposed invented strand cross-section, no new machinery, no people, no invented label or certification; unobtrusive existing markings only. This is a photographic quality and lighting enhancement; do not redesign the product. No text overlays, watermark or promotional graphics.",
+    "reference": "public/assets/essen/acsr-reel.webp",
+    "asset": "public/assets/product-details/acsr-detail-v1.webp",
+    "status": "In Review",
+    "scope": "Product photographic reconstruction from the supplied image; material form and winding retained. Original brochure remains the technical authority."
+  },
+  {
+    "key": "pc-wire-detail",
+    "prompt": "Use case: precise-object-edit. Asset: website specification product photograph, landscape 3:2. Refine this exact photograph of smooth prestressing wire coils into a sharp industrial product detail. Preserve the same coils, straps, actual wire geometry and material form. Restrained warm sidelighting revealing the smooth parallel wire texture, natural dark steel shadows, no exaggerated chrome. Fill a landscape 3:2 composition with the wire product, no extra coils or factory architecture, no invented markings or labels. This is a photographic quality and lighting enhancement; do not redesign the product. No text overlays, watermark or promotional graphics.",
+    "reference": "public/assets/essen/pc-wire-coils.webp",
+    "asset": "public/assets/product-details/pc-wire-detail-v1.webp",
+    "status": "In Review",
+    "scope": "Product photographic reconstruction from the supplied image; material form and winding retained. Original brochure remains the technical authority."
+  },
+  {
+    "key": "galv-detail",
+    "prompt": "Use case: precise-object-edit. Asset: website specification product photograph, landscape 3:2. Refine this exact photograph of the packed galvanised steel wire coils. Preserve the same number, relative dimensions, straps and winding pattern. Make a polished sharp product photograph with attractive soft warm sidelight, neutral steel, quiet grey floor/backdrop, restrained shadows. No added coils, stock, factory architecture, machine parts, people, labels or exaggerated metal shine. Entire product grouping remains visible. This is a photographic quality and lighting enhancement; do not redesign the product. No text overlays, watermark or promotional graphics.",
+    "reference": "public/assets/essen/galvanised-coils.webp",
+    "asset": "public/assets/product-details/galv-detail-v1.webp",
+    "status": "In Review",
+    "scope": "Product photographic reconstruction from the supplied image; material form and winding retained. Original brochure remains the technical authority."
+  },
+  {
+    "key": "duct-detail",
+    "prompt": "Use case: precise-object-edit. Asset: website specification product photograph, landscape 3:2. Refine this exact wire-pack photograph into a crisp close product photograph. Preserve its cardboard core, steel wire winding, band arrangement and original dimensions. Natural warm raking light on steel, clean restrained industrial colour, quiet defocused background only, no extra packs or machinery, no invented readable label details or certification marks. Product fills landscape 3:2 frame with no jagged cut-out edge. This is a photographic quality and lighting enhancement; do not redesign the product. No text overlays, watermark or promotional graphics.",
+    "reference": "public/assets/essen/drawn-wire-pack.webp",
+    "asset": "public/assets/product-details/duct-detail-v1.webp",
+    "status": "In Review",
+    "scope": "Product photographic reconstruction from the supplied image; material form and winding retained. Original brochure remains the technical authority."
+  }
+]

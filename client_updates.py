@@ -28,6 +28,20 @@ PRODUCTS=[
  ('spring','Mattress Spring Wire','Engineering & industry','Steel wire formed by bedding manufacturers into spring components. Confirm the wire grade, dimensions and pack arrangement for the spring-forming process.','cold-drawn-brochure','essen/spring-forms'),
  ('duct','Duct Wire','Engineering & industry','Steel wire for duct and cable-installation requirements. Describe the intended function, dimensions, handling and pack requirements in the enquiry.','company-brochure','essen/drawn-wire-pack'),
  ('special','Specialist Wires','Engineering & industry','Wire for downstream forming, nail manufacture, binding and other specified industrial uses. Discuss the finished application and required wire properties.','cold-drawn-brochure','essen/wire-takeup-detail')]
+PROFILE_IMAGES={
+ 'pc':('company/strand-v2','Prestressing strand at Essen Steel'),
+ 'pc-wire':('product-details/pc-wire-detail-v1','Prestressing wire coils'),
+ 'acsr':('product-details/acsr-detail-v1','Steel core wire on a wooden drum'),
+ 'as-wire':('essen/as-wire-section','Aluminium-clad steel wire section views'),
+ 'cable-armouring':('essen/cable-wire-stock','Steel wire coils on carriers'),
+ 'submarine-armouring':('essen/wire-dispatch','Steel wire coils prepared for handling'),
+ 'galv':('product-details/galv-detail-v1','Galvanised steel wire coils'),
+ 'cold-drawn':('tiles/cold-drawn-v1','Cold drawn wire packing'),
+ 'spring':('product-details/spring-assembly-v1','Mattress spring assemblies'),
+ 'duct':('product-details/duct-detail-v1','Packed steel wire'),
+ 'special':('product-details/wire-takeup-v1','Wire take-up and packing'),
+}
+
 PROFILES={
  'pc': [('Construction','Seven-wire, low-relaxation prestressing strand'),('Literature coverage','ASTM, BS and other listed national standard tables'),('Selection factors','Nominal diameter, tensile grade, relaxation class and packing')],
  'pc-wire':[('Material form','Prestressing wire, distinct from seven-wire strand'),('Literature references','ASTM A421/A421M and BS 5896 are listed'),('Selection factors','Wire designation, surface finish, relaxation and coil arrangement')],
@@ -214,12 +228,12 @@ def finalise_page(body,path=''):
     # Company scenes use real photographs supplied in the December image folder.
     company = {
       'about':[('refresh/about-stock-v1','company/exterior-v2','Essen Steel factory exterior and entrance')],
-      'technology':[('original/technology-e-phos-thumb-a','company/hall-v2','Production equipment and clear aisles inside Essen Steel'),('refresh/green-process-v1','company/green-v2','Surface-treatment equipment within Essen Steel’s factory')],
+      'technology':[('original/technology-e-phos-thumb-a','company/hall-v2','Production equipment and clear aisles inside Essen Steel'),('refresh/green-process-v1','company/green-v2','Surface-treatment equipment within Essen Steel’s factory'),('original/technology-e-phos-thumb-b','company/controls-v1','Inline process equipment and controls at Essen Steel'),('original/technology-low-relaxation-line-thumb','company/low-relaxation-v1','Reel equipment shown in Essen Steel’s low-relaxation line'),('original/technology-safety-first-thumb','company/guards-v1','Guarded manufacturing equipment at Essen Steel')],
       'sustainability':[('refresh/green-process-v1','company/green-v2','Surface-treatment equipment within Essen Steel’s factory'),('essen/galvanising-hall','company/hall-v2','Essen Steel manufacturing hall')],
       'partnership':[('refresh/dispatch-v1','company/packed-v1','Wrapped strand coils prepared for delivery'),('essen/digital-control','company/meeting-v1','A technical meeting at Essen Steel'),('essen/strand-stock','company/stock-v2','Wire stock arranged inside Essen Steel')],
       'contact':[('essen/wire-dispatch','company/exterior-v2','Essen Steel factory and office entrance')],
       'innovation':[('essen/digital-control','company/meeting-v1','A cross-functional meeting at Essen Steel')],
-      'standards':[('original/standards-testing-facility-thumb-a','company/laboratory-v2','Testing apparatus in Essen Steel’s laboratory')],
+      'standards':[('original/standards-testing-facility-thumb-a','company/laboratory-v2','Testing apparatus in Essen Steel’s laboratory'),('original/standards-testing-facility-thumb-b','company/specimen-v1','Steel strand specimens prepared for laboratory testing')],
       'events':[('essen/drawing-factory','company/meeting-v1','A meeting with the Essen Steel team')],
       'news':[('essen/digital-control','company/exterior-v2','Essen Steel factory exterior'),('essen/strand-production','company/strand-v2','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
       'insights':[('essen/strand-production','company/strand-v2','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
@@ -263,7 +277,7 @@ def rebuild(ctx):
     intro='<section class="wrap ed-library-hero">'+label('Technical resources / Document centre')+'<h1>The information.<br><span>Behind the material.</span></h1><div><p class="ed-lead">Product brochures, management-system certificates, product approvals, environmental information and company policies.</p><p>Brochures are available through business registration. Certification records show their own scope, dates and conditions.</p></div></section>'
     page('downloads','Document Centre | Product Brochures and Certification','Explore Essen Steel product brochures, certification documents, environmental statements and policies. Register to download product literature.',intro+library(DOCUMENTS))
     certs=[d for d in DOCUMENTS if d['category'] not in ['brochures','policies']]
-    certintro=hero('Manufacturing / Certifications','The scope.<br>The date.<br><span>The evidence.</span>','Management systems, product conformity, authority records and environmental verification have different purposes. Review the document that applies to your material and procurement requirement.','documents/iso-9001','Essen Steel ISO 9001 certificate',action('#management-certificates','Management systems')+action('#environmental','Environmental information'))
+    certintro=hero('Manufacturing / Certifications','The scope.<br>The date.<br><span>The evidence.</span>','Management systems, product conformity, authority records and environmental verification have different purposes. Review the document that applies to your material and procurement requirement.','company/specimen-v1','Steel strand specimens prepared for laboratory testing',action('#management-certificates','Management systems')+action('#environmental','Environmental information'))
     certintro+='<section class="wrap cp-document-note"><p>Dates below follow the supplied documents. A future expiry date does not replace issuer verification, surveillance conditions or a check of the applicable product scope. Editions that have passed their stated expiry are marked for renewal.</p></section>'
     page('certifications','Certifications and Product Environmental Documents','Review Essen Steel ISO 9001, 14001, 45001 and 50001, product conformity, authority records, ICV and environmental verification documents.',certintro+library(certs))
 
@@ -301,8 +315,11 @@ def rebuild(ctx):
     for slug,name,category,desc,brochure,img in PRODUCTS:
         enquiry='/contact/?product='+quote(name)+'#quote'
         datasheet='/contact/?product='+quote(name)+'&amp;request=datasheet#quote'
-        body=hero('Products / '+category,e(name),desc,tile_asset(slug),tile_alt(slug),action(enquiry,'Discuss Your Specification',True)+action('#specifications','View Specifications')+action(datasheet,'Request a Data Sheet'))
-        body+='<section class="wrap cp-product-profile" id="specifications">'+heading('Specification guidance','Understand the material<br>before specifying.')+'<div class="cp-product-evidence"><figure>'+picture(img,name+' from Essen Steel product literature')+'<figcaption>'+e(name)+' · product detail</figcaption></figure><dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl></div><p>Use the product brochure for its dimensional tables and listed grades. Confirm the exact order specification and applicable certification with the technical team.</p>'+action(datasheet,'Request the current product data sheet')+'</section>'
+        detail_image,detail_caption=PROFILE_IMAGES[slug]
+        detail_class='cp-product-cross-section' if slug=='as-wire' else ''
+        cover={'pc-wire':('sliders/construction-v1','Completed concrete high-rise construction in Dubai'),'cold-drawn':('tiles/app-manufacturing-v2','Finished wire forms and nails from downstream manufacturing')}.get(slug,(tile_asset(slug),tile_alt(slug)))
+        body=hero('Products / '+category,e(name),desc,cover[0],cover[1],action(enquiry,'Discuss Your Specification',True)+action('#specifications','View Specifications')+action(datasheet,'Request a Data Sheet'))
+        body+='<section class="wrap cp-product-profile" id="specifications">'+heading('Specification guidance','Understand the material<br>before specifying.')+'<div class="cp-product-evidence"><figure class="'+detail_class+'">'+picture(detail_image,detail_caption)+'<figcaption>'+e(detail_caption)+'</figcaption></figure><dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl></div><p>Use the product brochure for its dimensional tables and listed grades. Confirm the exact order specification and applicable certification with the technical team.</p>'+action(datasheet,'Request the current product data sheet')+'</section>'
         body+='<section class="wrap cp-product-brief">'+heading('Technical conversation','Specify the material.<br>Describe the process.')+'<div class="cp-product-checks"><article><h3>Product and construction</h3><p>Identify the standard, grade, wire or strand construction, nominal dimensions and intended application.</p></article><article><h3>Mechanical properties and finish</h3><p>Give the required strength, elongation, relaxation or coating requirements applicable to this product.</p></article><article><h3>Packaging and handling</h3><p>Share coil or reel dimensions, pack weight and any limitations at your plant or site.</p></article><article><h3>Tests and documentation</h3><p>Agree test methods, reporting, identification and the current certification scope required for the order.</p></article></div></section>'
         body+=f'<section class="wrap cp-product-doc"><a href="/brochures/{brochure}/">{picture("documents/"+brochure,BROCHURES[brochure]["title"]+" cover")}</a><div>{label("Product literature")}<h2>Get into the detail.</h2><p>The supplied literature contains product information and specification tables. Match the selected row and standard to the exact material you intend to order.</p>{action("/brochures/"+brochure+"/","Register to download",True)}{action("/certifications/","Explore certification documents")}</div></section>'
         page('products/'+slug,name,name+' from Essen Steel. Explore the material, specification requirements, product literature and technical enquiry route.',body)

@@ -133,5 +133,37 @@
     "sha256": "1bbbbd6324e0b0009670eb8c361d7b6a9b9707283bdeec9464f1b25b44fbcaf2",
     "status": "Implemented",
     "scope": "Original photograph, orientation corrected, resized and WebP-compressed only. No generated content or retouching. Historical source; not a claim of present inventory."
+  },
+  {
+    "key": "controls",
+    "sourceFile": "IMG_20191016_131719.jpg",
+    "asset": "public/assets/company/controls-v1.webp",
+    "sha256": "762931e24504821eafada25b3c881ecc4c552fd4f0c8637980a6fcdd304206fc",
+    "status": "Implemented",
+    "scope": "Original client photograph, resized and compressed only; light/colour styling is non-destructive CSS."
+  },
+  {
+    "key": "low-relaxation",
+    "sourceFile": "IMG_20190622_103748.jpg",
+    "asset": "public/assets/company/low-relaxation-v1.webp",
+    "sha256": "2d31446612f6b293a770707b46f181147ddf8961838e037005cf97828a9d1649",
+    "status": "Implemented",
+    "scope": "Original client photograph, resized and compressed only; light/colour styling is non-destructive CSS."
+  },
+  {
+    "key": "guards",
+    "sourceFile": "IMG_20191016_131003.jpg",
+    "asset": "public/assets/company/guards-v1.webp",
+    "sha256": "401e0e68b3e4d7ecafc0be44bc16c1a5561bb01c00360f099b1511675ca5ce6f",
+    "status": "Implemented",
+    "scope": "Original client photograph, resized and compressed only; light/colour styling is non-destructive CSS."
+  },
+  {
+    "key": "specimen",
+    "sourceFile": "IMG_20190704_150037.jpg",
+    "asset": "public/assets/company/specimen-v1.webp",
+    "sha256": "41c8c0df846f1a83d537374a4cbe80c2dc2ad55804843f63eb4de0cd011d7197",
+    "status": "Implemented",
+    "scope": "Original client photograph, resized and compressed only; light/colour styling is non-destructive CSS."
   }
 ]

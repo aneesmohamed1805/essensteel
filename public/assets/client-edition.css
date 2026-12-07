@@ -157,3 +157,9 @@ img[src^="/assets/company/"]{filter:brightness(1.055) contrast(1.07) saturate(.9
 .ed-hero-image:has(>img[src^="/assets/company/"]){position:relative;isolation:isolate}
 .ed-hero-image:has(>img[src^="/assets/company/"])::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,rgba(255,222,174,.14),transparent 55%,rgba(21,34,47,.06));mix-blend-mode:soft-light}
 .factory::before{filter:brightness(1.045) contrast(1.05) saturate(.94)}
+
+/* Product detail photography matches the refreshed image treatment. */
+.cp-product-evidence figure{padding:0;background:transparent}
+.cp-product-evidence figure img{height:auto;aspect-ratio:3/2;object-fit:cover;background:#ecece8}
+.cp-product-evidence .cp-product-cross-section img{object-fit:contain;max-width:280px;background:#151515}
+.cp-product-evidence figure img[src^="/assets/essen/"]{filter:brightness(1.04) contrast(1.055) saturate(.94)}
