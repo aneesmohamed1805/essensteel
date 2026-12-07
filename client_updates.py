@@ -116,8 +116,18 @@ def main_navigation():
       ('Innovation','Better questions.<br>Shared solutions.','Technical development begins with understanding what the material needs to do in the client’s process.','/innovation/','Explore innovation',[('Technical Collaboration','/innovation/#collaboration'),('Product Development','/innovation/#development'),('Process Technology','/technology/'),('Environmental Information','/certifications/#environmental')],[('essen/process-monitoring','Process understanding','/innovation/','Connect product behaviour with manufacturing controls.'),('essen/galvanising-factory','Responsible technology','/sustainability/','Explore the process and its supporting evidence.')]),
       ('Projects','Start with the<br>project requirement.','Connect the application, material specification and delivery programme.','/projects/','Explore projects',[('Project Enquiries','/projects/'),('Global Map','/projects/#markets'),('Applications','/sectors/'),('LRPC Strand','/products/pc/')],[('essen/strand-coil','Prestressing requirements','/products/pc/','Discuss strand construction, grade and evidence.'),('essen/wire-dispatch','Planning supply','/partnership/','Consider packing, handling and staged receipt.')]),
       ('News & Insights','Knowledge.<br>Company updates.','Technical reading, company news and ways to connect with the Essen team.','/news/','News & insights',[('Company News','/news/'),('Events','/events/'),('Insights','/insights/'),('LinkedIn',LINKEDIN)],[('essen/strand-production','Understanding PC Strand','/insights/pc-strand/','How the strand works in concrete construction.'),('essen/process-monitoring','Mill Test Reports','/insights/mill-test-report/','Connect the material identifier with its results.')])]
+    menu_images={
+      'Corporate':['company/exterior-v1','company/meeting-v1'],
+      'Products':['documents/lrpc-brochure','refresh/markets-v1'],
+      'Applications':['polish/bridge-infra-v1','sliders/power-v1'],
+      'Manufacturing':['company/hall-v1','documents/iso-50001'],
+      'Innovation':['company/production-v1','company/green-v1'],
+      'Projects':['polish/bridge-pc-v1','company/stock-v1'],
+      'News & Insights':['polish/strand-v1','polish/documentation-v1'],
+    }
     out=''
     for title,h,desc,url,cta,links,cards in groups:
+        cards=[(menu_images[title][i],t,u,d) for i,(_,t,u,d) in enumerate(cards)]
         out+=f'<details class="mega-menu"><summary>{title}<span class="mega-chevron" aria-hidden="true"></span></summary><div class="mega-panel"><div class="mega-grid"><div class="mega-intro">{label(title)}<h2>{h}</h2><p>{desc}</p>{action(url,cta,True)}</div><ul class="mega-links">'+''.join(f'<li><a href="{u}">{e(t)}<span aria-hidden="true">↗</span></a></li>' for t,u in links)+'</ul>'
         out+=''.join(f'<a class="mega-card" href="{u}">{picture(img,"",eager=False)}<h3>{t}</h3><p>{d}</p><span class="textlink">Explore →</span></a>' for img,t,u,d in cards)
         out+=f'<div class="mega-aside">{label("Talk to Essen Steel")}<h3>Bring the requirement.</h3><p>Share the application, product specification and documents your project needs.</p>{action("/contact/#quote","Discuss your specification")}</div></div></div></details>'
@@ -193,8 +203,29 @@ def finalise_page(body,path=''):
       'partnership': [('essen/wire-dispatch','refresh/dispatch-v1','Wrapped strand stock prepared for handling and delivery')],
       'markets': [('essen/wire-dispatch','refresh/markets-v1','Container port logistics supporting international supply')],
       'projects': [('essen/strand-coil','refresh/projects-v1','Architectural context based on Downtown Views II')],
+      'innovation': [('essen/process-monitoring','company/production-v1','Wire take-up stations and coils at Essen Steel')],
+      'sectors': [('essen/strand-production','sliders/rail-v2','A freight train crossing a concrete railway viaduct in the UAE')],
+      'insights/pc-strand': [('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment')],
+      'insights/mill-test-report': [('original/standards-testing-facility-thumb-c','polish/documentation-v1','Inspection paperwork with steel wire and measurement tools')],
+
     }
     for old,new,alt in refresh.get(path,[]):
+        body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)
+    # Company scenes use real photographs supplied in the December image folder.
+    company = {
+      'about':[('refresh/about-stock-v1','company/exterior-v1','Essen Steel factory exterior and entrance')],
+      'technology':[('original/technology-e-phos-thumb-a','company/hall-v1','Production equipment and clear aisles inside Essen Steel'),('refresh/green-process-v1','company/green-v1','Surface-treatment equipment within Essen Steel’s factory')],
+      'sustainability':[('refresh/green-process-v1','company/green-v1','Surface-treatment equipment within Essen Steel’s factory'),('essen/galvanising-hall','company/hall-v1','Essen Steel manufacturing hall')],
+      'partnership':[('refresh/dispatch-v1','company/packed-v1','Wrapped strand coils prepared for delivery'),('essen/digital-control','company/meeting-v1','A technical meeting at Essen Steel'),('essen/strand-stock','company/stock-v1','Wire stock arranged inside Essen Steel')],
+      'contact':[('essen/wire-dispatch','company/exterior-v1','Essen Steel factory and office entrance')],
+      'innovation':[('essen/digital-control','company/meeting-v1','A cross-functional meeting at Essen Steel')],
+      'standards':[('original/standards-testing-facility-thumb-a','company/laboratory-v1','Testing apparatus in Essen Steel’s laboratory')],
+      'events':[('essen/drawing-factory','company/meeting-v1','A meeting with the Essen Steel team')],
+      'news':[('essen/digital-control','company/exterior-v1','Essen Steel factory exterior'),('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+      'insights':[('essen/strand-production','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+      '':[('essen/strand-packing','polish/strand-v1','Prestressing strand in the manufacturing environment'),('original/standards-testing-facility-thumb-b','polish/documentation-v1','Inspection paperwork and measurement tools')],
+    }
+    for old,new,alt in company.get(path,[]):
         body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)
     return body
 
@@ -270,8 +301,8 @@ def rebuild(ctx):
     for slug,name,category,desc,brochure,img in PRODUCTS:
         enquiry='/contact/?product='+quote(name)+'#quote'
         datasheet='/contact/?product='+quote(name)+'&amp;request=datasheet#quote'
-        body=hero('Products / '+category,e(name),desc,img,name+' product detail',action(enquiry,'Discuss Your Specification',True)+action('#specifications','View Specifications')+action(datasheet,'Request a Data Sheet'))
-        body+='<section class="wrap cp-product-profile" id="specifications">'+heading('Specification guidance','Understand the material<br>before specifying.')+'<dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl><p>Use the product brochure for its dimensional tables and listed grades. Confirm the exact order specification and applicable certification with the technical team.</p>'+action(datasheet,'Request the current product data sheet')+'</section>'
+        body=hero('Products / '+category,e(name),desc,tile_asset(slug),tile_alt(slug),action(enquiry,'Discuss Your Specification',True)+action('#specifications','View Specifications')+action(datasheet,'Request a Data Sheet'))
+        body+='<section class="wrap cp-product-profile" id="specifications">'+heading('Specification guidance','Understand the material<br>before specifying.')+'<div class="cp-product-evidence"><figure>'+picture(img,name+' from Essen Steel product literature')+'<figcaption>'+e(name)+' · product detail</figcaption></figure><dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl></div><p>Use the product brochure for its dimensional tables and listed grades. Confirm the exact order specification and applicable certification with the technical team.</p>'+action(datasheet,'Request the current product data sheet')+'</section>'
         body+='<section class="wrap cp-product-brief">'+heading('Technical conversation','Specify the material.<br>Describe the process.')+'<div class="cp-product-checks"><article><h3>Product and construction</h3><p>Identify the standard, grade, wire or strand construction, nominal dimensions and intended application.</p></article><article><h3>Mechanical properties and finish</h3><p>Give the required strength, elongation, relaxation or coating requirements applicable to this product.</p></article><article><h3>Packaging and handling</h3><p>Share coil or reel dimensions, pack weight and any limitations at your plant or site.</p></article><article><h3>Tests and documentation</h3><p>Agree test methods, reporting, identification and the current certification scope required for the order.</p></article></div></section>'
         body+=f'<section class="wrap cp-product-doc"><a href="/brochures/{brochure}/">{picture("documents/"+brochure,BROCHURES[brochure]["title"]+" cover")}</a><div>{label("Product literature")}<h2>Get into the detail.</h2><p>The supplied literature contains product information and specification tables. Match the selected row and standard to the exact material you intend to order.</p>{action("/brochures/"+brochure+"/","Register to download",True)}{action("/certifications/","Explore certification documents")}</div></section>'
         page('products/'+slug,name,name+' from Essen Steel. Explore the material, specification requirements, product literature and technical enquiry route.',body)

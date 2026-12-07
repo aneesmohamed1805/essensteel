@@ -1,0 +1,58 @@
+[
+  {
+    "key": "bridge-pc",
+    "prompt": "Use case: photorealistic-natural. Create a polished landscape 3:2 architectural photograph based faithfully on this Al Khail Avenue bridge reference. Keep its real curved elevated concrete ramps, ordinary piers, mall and urban Dubai setting. Closer composition led by bridge geometry, beautiful restrained golden-hour side light on concrete, natural blue sky, realistic cars at correct scale. Completed clean road setting. No giant foreground wire, no fantasy towers, no dramatic impossible bridge, no text or watermark.",
+    "refs": [
+      "slider-reference/avenue.jpg"
+    ],
+    "source": "/workspace/scratch/4b5fe7989c83/generated_images/exec-6b31964a-0e3e-462e-9a94-315989d26036.png",
+    "asset": "public/assets/polish/bridge-pc-v1.webp",
+    "status": "In Review",
+    "scope": "Reference-based application reconstruction; does not establish Essen supply to the pictured structure.",
+    "sha256": "375dd86bb323f19c4b24899f6008f6ecf551a761e165cb408556f8f16d6b59ad"
+  },
+  {
+    "key": "bridge-infra",
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 editorial architectural photograph based faithfully on this Hessa\u2013Al Khail interchange reference. Preserve the actual sweeping concrete elevated ramp, regular piers, highway lanes and flat Dubai urban terrain. Realistic road markings and small cars, low warm late afternoon sun skimming concrete, subtle atmospheric depth, restrained natural colour. Infrastructure is dominant, believable engineering, no invented towers, no mountains, no surreal sunset, no foreground products, no text or watermark.",
+    "refs": [
+      "social-reference/hessa-official-0.jpg"
+    ],
+    "source": "/workspace/scratch/4b5fe7989c83/generated_images/exec-6a535715-af71-4086-8583-d5cff9ab9f71.png",
+    "asset": "public/assets/polish/bridge-infra-v1.webp",
+    "status": "In Review",
+    "scope": "Reference-based application reconstruction; does not establish Essen supply to the pictured structure.",
+    "sha256": "f546cd15d81e57d4f1a7dd76a9b112c355f96671e176d0d2934551d71ce6ec00"
+  },
+  {
+    "key": "strand",
+    "prompt": "Use case: lighting-weather. Refine this actual Essen factory strand photograph into a polished 3:2 website photograph. Preserve every real steel strand lay, coil placement, wire scale and machinery geometry. Improve clarity, light and framing; natural warm side light and cooler shadows, clean photographic contrast, realistic dark metallic material rather than chrome. No additional machinery, no invented cutaway, no text, no watermark.",
+    "refs": [
+      "rebuild/public/assets/essen/strand-production.webp"
+    ],
+    "source": "/workspace/scratch/4b5fe7989c83/generated_images/exec-9aa776a1-b14b-48cd-a780-5d46caa77651.png",
+    "asset": "public/assets/polish/strand-v1.webp",
+    "status": "In Review",
+    "scope": "Lighting refinement of authentic product photograph; original retained.",
+    "sha256": "3f144e718bbe897c2ae45f38b0888312332e97cd9587201d9a23853552000110"
+  },
+  {
+    "key": "collaboration",
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 photograph for technical collaboration at a steel wire supplier. A quietly precise engineering workbench with a small coil of fine steel wire, digital caliper resting beside it, modest short wire samples and technical drawing sheets. Natural window sidelight, warm highlights and charcoal grey shadows, real working material texture, premium industrial editorial photography. Objects all normal scale, no giant staged coil, no hands, no people, no invented machinery or readable specifications, no text or logos. Subject in centre suitable for image tile cropping.",
+    "refs": [],
+    "source": "/workspace/scratch/4b5fe7989c83/generated_images/exec-3a1ec888-5767-4506-b88a-0736a3d25d63.png",
+    "asset": "public/assets/polish/collaboration-v1.webp",
+    "status": "In Review",
+    "scope": "Conceptual technical still-life; not an actual company inspection record.",
+    "sha256": "0b0d19111769f2e66793c90d0e346eb6dc147c277fe2331f12ac926fd04ffaa9"
+  },
+  {
+    "key": "documentation",
+    "prompt": "Use case: photorealistic-natural. Landscape 3:2 editorial photograph for an article about steel mill test reports. A neat technical desk with an unbranded inspection report sheet showing subtle ruled tables without readable text or numbers, a modest small steel wire sample and micrometer beside it. Cool grey desk with warm natural side light, precise realistic materials and attractive shadows. No fake certificate seals, no logos, no invented legible test results, no large staged coil, no watermark.",
+    "refs": [],
+    "source": "/workspace/scratch/4b5fe7989c83/generated_images/exec-c2fd5fc9-4ec1-41b2-8f17-489a97013cd1.png",
+    "asset": "public/assets/polish/documentation-v1.webp",
+    "status": "In Review",
+    "scope": "Conceptual technical still-life; not an actual company inspection record.",
+    "sha256": "695aaa5789c348b53a1b567a54a9512993f0f4fc7fba61a3ea4616955aff8065"
+  }
+]

@@ -22,7 +22,28 @@ ALTS = {
 }
 
 def tile_asset(key):
-    return 'tiles/' + key + ('-v2' if key == 'app-manufacturing' else '-v1')
+    return OVERRIDES.get(key, 'tiles/' + key + ('-v2' if key == 'app-manufacturing' else '-v1'))
 
 def tile_alt(key):
     return ALTS[key]
+
+OVERRIDES = {
+ 'as-wire':'tiles/app-power-v1','cable-armouring':'company/production-v1','submarine-armouring':'company/stock-v1',
+ 'pc':'polish/bridge-pc-v1', 'app-infra':'polish/bridge-infra-v1',
+ 'acsr':'sliders/power-v1', 'galv':'sliders/other-v1',
+ 'duct':'sliders/telecommunications-v1', 'special':'tiles/app-manufacturing-v2',
+ 'app-construction':'sliders/construction-v1',
+ 'app-power':'tiles/app-power-v1', 'app-telecommunications':'tiles/app-telecommunications-v1',
+}
+ALTS.update({
+ 'as-wire':'Overhead power-line infrastructure and conductors',
+ 'cable-armouring':'Steel wire coils on take-up stations inside Essen Steel',
+ 'submarine-armouring':'Steel wire stock coils within Essen Steel’s factory',
+ 'pc':'Curved concrete access bridges in a Dubai urban setting with late-afternoon light',
+ 'app-infra':'Sweeping elevated concrete ramp at a Dubai highway interchange in warm sunlight',
+ 'acsr':'Overhead transmission towers and conductors in evening light',
+ 'galv':'Galvanised chain-link fencing beside a date palm plantation',
+ 'duct':'Cable ducts laid along an urban installation route',
+ 'special':'Finished nails and wire forms in a downstream manufacturing workshop',
+ 'app-construction':'Completed high-rise buildings with vertical facade fins in Dubai',
+})
