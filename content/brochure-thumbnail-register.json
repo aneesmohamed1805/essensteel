@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lrpc-brochure",
+    "source": "lrpc-brochure.pdf",
+    "thumbnail": "/assets/documents/lrpc-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "dc81402a2eac54eb355c34774e72e2574b0489fbaa3201372185af9512328b20",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "acsr-brochure",
+    "source": "acsr-brochure.pdf",
+    "thumbnail": "/assets/documents/acsr-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "652eed734898355751dbfc9c0ed9fd8d53421ccdac051b5fd44a9ee1d9a15089",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "as-wire-brochure",
+    "source": "as-wire-brochure.pdf",
+    "thumbnail": "/assets/documents/as-wire-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "a40e6bd7b4ad6cf5b8fffde31ca8061601b1ebe8fb8c31dfb799b05052d6d8e1",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "cable-armouring-brochure",
+    "source": "cable-armouring-brochure.pdf",
+    "thumbnail": "/assets/documents/cable-armouring-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "7c30f8c7cea775a528739ca8f4a7239a50c6701b34a3a73765c629f056d1489a",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "cold-drawn-brochure",
+    "source": "cold-drawn-brochure.pdf",
+    "thumbnail": "/assets/documents/cold-drawn-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "89bb49560ddffbb2368d11cef3b2d7dd093377a8de03904ab25aa7b132b43edd",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "galvanised-brochure",
+    "source": "galvanised-brochure.pdf",
+    "thumbnail": "/assets/documents/galvanised-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "df89c2daae830e4419e78ef7b7a7194903490b94a337a5fdd936c8faf691263d",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "pc-wire-brochure",
+    "source": "pc-wire-brochure.pdf",
+    "thumbnail": "/assets/documents/pc-wire-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "5dd225394de216d932c83242e77509800b745df2b15021eaeb539de1d91ececb",
+    "width": 714,
+    "height": 951
+  },
+  {
+    "id": "submarine-brochure",
+    "source": "submarine-brochure.pdf",
+    "thumbnail": "/assets/documents/submarine-brochure.webp",
+    "clip": [
+      594.0,
+      0.0,
+      1188.0,
+      792.0
+    ],
+    "rule": "Right half of page 1, at the centre fold; PDF unchanged",
+    "pdf_sha256": "6761a940f7140bb85684d19dddd3c73a1b60012cfafabad06ce8bce5964af56b",
+    "width": 714,
+    "height": 951
+  }
+]

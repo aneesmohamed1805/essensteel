@@ -40,6 +40,8 @@ for path,page in pages.items():
     if page.h1!=1:errors.append((path,'H1 count',page.h1))
     if not page.title or not page.description:errors.append((path,'Missing metadata'))
     if 'noindex,nofollow' not in text:errors.append((path,'Staging robots missing'))
+    for anchor in re.findall(r'<a\b[^>]*>[\s\S]*?</a>',text):
+        if re.search('[←→↑↓↗↘↙↖]',anchor):errors.append((path,'Arrow remains on link'))
     for image in page.images:
         if 'public'+image not in available:errors.append((path,'Missing image',image))
     for href in page.links:
@@ -66,6 +68,12 @@ assert 'data-region="Asia"' in (PUBLIC/'products/index.html').read_text()
 assert 'data-region="Asia"' in (PUBLIC/'projects/index.html').read_text()
 for path in ['policies','certifications','innovation','news','events','markets']:
     assert (PUBLIC/path/'index.html').exists(),path
+for path in PUBLIC.glob('products/*/index.html'):
+    assert 'id="specifications"' in path.read_text(),path
+contact=(PUBLIC/'contact/index.html').read_text()
+for field in ['Product','Specification','Quantity','Delivery destination','Required delivery date']:
+    assert 'name="'+field+'"' in contact,field
+assert 'Send Enquiry' in contact
 assert len((PUBLIC/'_redirects').read_text().splitlines())==11
 (ROOT/'content/page-register.json').write_text(json.dumps(register,indent=2))
 if errors:

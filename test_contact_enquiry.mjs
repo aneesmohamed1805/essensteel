@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {onRequestPost} from './functions/api/contact-enquiry.js';
+const site='https://essensteel-git-review.pages.dev';
+const data={'Name':'Example Buyer','Company':'Example Company','Work email':'buyer@example.test','Product':'LRPC Strand','Specification':'Grade and diameter to project standard','Quantity':'10 tonnes','Delivery destination':'Abu Dhabi, UAE','Required delivery date':'2027-01-20','Enquiry type':'Quote enquiry'};
+const request=(body,origin=site)=>new Request(site+'/api/contact-enquiry',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify(body)});
+let calls=0;let captured;
+globalThis.fetch=async(url,options)=>{calls++;captured=options.body;return new Response('{}',{status:200});};
+assert.equal((await onRequestPost({request:request(data,'https://other.example'),env:{}})).status,403);
+assert.equal((await onRequestPost({request:request({...data,Product:''}),env:{}})).status,400);
+assert.equal((await onRequestPost({request:request(data),env:{}})).status,503);
+assert.equal(calls,0);
+const env={MAILGUN_API_KEY:'test-only-key',MAILGUN_DOMAIN:'example.test'};
+const sent=await onRequestPost({request:request(data),env});assert.equal(sent.status,200);assert.equal((await sent.json()).sent,true);
+for(const field of ['Product: LRPC Strand','Quantity: 10 tonnes','Delivery destination: Abu Dhabi, UAE','Required delivery date: 2027-01-20'])assert.ok(captured.get('text').includes(field),field);
+await onRequestPost({request:request({...data,'Enquiry type':'Data sheet request'}),env});assert.equal(captured.get('subject'),'Essen Steel product data sheet request');
+globalThis.fetch=async()=>new Response('{}',{status:500});
+assert.equal((await onRequestPost({request:request(data),env})).status,502);
+console.log('Passed: enquiry field capture, origin and required-field checks, missing service, data-sheet routing and delivery failure; all email delivery mocked.');

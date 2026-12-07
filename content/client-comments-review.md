@@ -101,7 +101,7 @@ On successful delivery, an HMAC-signed URL permits access to that specific broch
 - News & Insights: Company News, Events, Insights, official LinkedIn. No fabricated dated event or project content.
 - Product and Project maps use Natural Earth 110m country geometry from https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson (public-domain base data). Manufacturing origin is Kizad/Abu Dhabi; region interaction is geographical context, not claimed project pins or delivery coverage for every highlighted country.
 - Source imagery provenance is recorded in client-image-register.json. No generated replacement product geometry. Private workshop, invoice and personal-address pages are not made public.
-- Existing contact form layout retained. Its earlier mailto-based behaviour is separate from the new brochure endpoint; full enquiry Mailgun routing remains a launch dependency.
+- Contact form layout retained and structured specification, quantity, destination and delivery-date fields added. The enquiry endpoint is prepared for Mailgun; activation awaits service configuration. See product-enquiry-review.md for the follow-up route audit, front-cover-only thumbnails and arrow removal.
 
 ## Verification
 

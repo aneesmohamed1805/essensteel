@@ -6,7 +6,7 @@ The latest supplied brand and technical inputs are implemented by `client_update
 
 Brochure registration runs through Cloudflare Pages Functions. Required environment settings are `MAILGUN_API_KEY`, `MAILGUN_DOMAIN` and a strong separate `BROCHURE_DOWNLOAD_SECRET`. Optional settings are `MAILGUN_API_BASE` (`https://api.mailgun.net` or `https://api.eu.mailgun.net`), `MAILGUN_FROM` and `BROCHURE_LEADS_TO` (defaults to the sales address). Do not put credentials in source or browser scripts. An unconfigured or failed delivery returns an honest unavailable/error state and does not issue a download URL. Successful delivery issues a document-specific HMAC URL valid for 30 minutes; document middleware validates access. Policies and certificates are ungated.
 
-Run `python3 build.py`, `python3 verify_site.py` and `node test_brochure_registration.mjs`. The registration tests mock all message delivery. Live Mailgun delivery and final privacy review remain pending. The original contact form remains a separate integration task. Do not publish the supplied raw certificate ZIPs: the public BIS LRPC copy excludes the invoice/correspondence, and the BIS GI public copy removes private residential correspondence details.
+Run `python3 build.py`, `python3 verify_site.py` and `node test_brochure_registration.mjs` and `node test_contact_enquiry.mjs`. The registration tests mock all message delivery. Live Mailgun delivery and final privacy review remain pending. The quote form now has structured specification, quantity, destination and delivery-date fields, with a prepared Mailgun endpoint. Live enquiry delivery awaits the same service configuration. Do not publish the supplied raw certificate ZIPs: the public BIS LRPC copy excludes the invoice/correspondence, and the BIS GI public copy removes private residential correspondence details.
 
 The supplied 2026 corporate PDF is cover artwork only. Keep the existing full brochure until the complete replacement arrives. Three product environmental verification statements require their corresponding EPD/LCA calculations, which have not been supplied. Some newer approvals have nevertheless expired; their own dates and scope are shown. Named case studies and dated event listings await client selection/input. Production and DNS are unchanged.
 
@@ -62,3 +62,5 @@ Legacy project URLs to reconcile during launch planning:
 - `/portfolio_page/title-placeholder-for-first-project/` — Deira Mall
 
 If approved detail pages are prepared, redirect each legacy path to its corresponding page. Otherwise, review each destination with the site owner before setting redirects.
+
+Product brochure thumbnails use only the right-hand front cover from page-one cover spreads. Run `python3 render_brochure_covers.py` when replacing those source PDFs. The command does not modify the PDFs. See content/product-enquiry-review.md for the route audit and arrow removal.

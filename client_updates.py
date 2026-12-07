@@ -4,6 +4,7 @@ from html import escape as e
 import json,re
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from urllib.parse import quote
 from redesign import hero,heading,label,action,picture,endnote
 
 HERE=Path(__file__).parent
@@ -118,7 +119,7 @@ def main_navigation():
     for title,h,desc,url,cta,links,cards in groups:
         out+=f'<details class="mega-menu"><summary>{title}<span class="mega-chevron" aria-hidden="true"></span></summary><div class="mega-panel"><div class="mega-grid"><div class="mega-intro">{label(title)}<h2>{h}</h2><p>{desc}</p>{action(url,cta,True)}</div><ul class="mega-links">'+''.join(f'<li><a href="{u}">{e(t)}<span aria-hidden="true">↗</span></a></li>' for t,u in links)+'</ul>'
         out+=''.join(f'<a class="mega-card" href="{u}">{picture(img,"",eager=False)}<h3>{t}</h3><p>{d}</p><span class="textlink">Explore →</span></a>' for img,t,u,d in cards)
-        out+=f'<div class="mega-aside">{label("Talk to Essen Steel")}<h3>Bring the requirement.</h3><p>Share the application, product specification and documents your project needs.</p>{action("/contact/#quote","Find out more")}</div></div></div></details>'
+        out+=f'<div class="mega-aside">{label("Talk to Essen Steel")}<h3>Bring the requirement.</h3><p>Share the application, product specification and documents your project needs.</p>{action("/contact/#quote","Discuss your specification")}</div></div></div></details>'
     return out+'<a href="/contact/">Contact</a>'
 
 def finalise_page(body):
@@ -162,6 +163,7 @@ def finalise_page(body):
         if 'href="/brochures/' in tag:tag=tag.replace(' download','').replace(' target="_blank"','')
         return tag
     body=re.sub(r'<a\b[^>]*>',clean_anchor,body)
+    body=body.replace('Find out more','Discuss your requirements')
     # Keep provenance in the review register; public language speaks as Essen.
     for before,after in {
       'Client-supplied product literature.':'Product literature.',
@@ -184,6 +186,17 @@ def finalise_page(body):
     }.items():body=body.replace(before,after)
     body=re.sub(r'Reduced [Cc]arbon [Ff]ootprints?','Low carbon footprints',body,flags=re.I)
     return body
+
+def strip_link_arrows(html):
+    arrows=re.compile(r'[←→↑↓↗↘↙↖⇒➜➝⟶]|&(?:rarr|larr|uarr|darr|nearr|searr|swarr|nwarr);')
+    def clean(m):
+        tag=m[0]
+        if tag.startswith('<button') and ('data-slide-step' in tag or 'aria-label="Previous' in tag or 'aria-label="Next' in tag):return tag
+        tag=arrows.sub('',tag)
+        tag=re.sub(r'<span\b[^>]*>\s*</span>','',tag)
+        tag=re.sub(r'\s+</a>','</a>',tag)
+        return tag
+    return re.sub(r'<a\b[^>]*>[\s\S]*?</a>|<button\b[^>]*>[\s\S]*?</button>',clean,html)
 
 def rebuild(ctx):
     def page(path,title,description,content):ctx['page'](path,title,description,'<div class="editorial client-edition" data-design="editorial">'+content+'</div>')
@@ -244,8 +257,10 @@ def rebuild(ctx):
     catalogue+='<div id="markets">'+map_block()+'</div>'
     page('products','Steel Wire and Strand Products','Explore Essen Steel LRPC strand, PC wire, ACSR core, aluminium-clad wire, cable armouring, galvanised wire and industrial products.',catalogue)
     for slug,name,category,desc,brochure,img in PRODUCTS:
-        body=hero('Products / '+category,e(name),desc,img,name+' product detail',action('/contact/#quote','Discuss your specification',True)+action('/brochures/'+brochure+'/','Register for the brochure'))
-        body+='<section class="wrap cp-product-profile">'+heading('The product profile','Understand the material<br>before specifying.')+'<dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl><p>References in the literature are not a substitute for the exact order specification or the current applicable certificate scope.</p></section>'
+        enquiry='/contact/?product='+quote(name)+'#quote'
+        datasheet='/contact/?product='+quote(name)+'&amp;request=datasheet#quote'
+        body=hero('Products / '+category,e(name),desc,img,name+' product detail',action(enquiry,'Discuss Your Specification',True)+action('#specifications','View Specifications')+action(datasheet,'Request a Data Sheet'))
+        body+='<section class="wrap cp-product-profile" id="specifications">'+heading('Specification guidance','Understand the material<br>before specifying.')+'<dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in PROFILES[slug])+'</dl><p>Use the product brochure for its dimensional tables and listed grades. Confirm the exact order specification and applicable certification with the technical team.</p>'+action(datasheet,'Request the current product data sheet')+'</section>'
         body+='<section class="wrap cp-product-brief">'+heading('Technical conversation','Specify the material.<br>Describe the process.')+'<div class="cp-product-checks"><article><h3>Product and construction</h3><p>Identify the standard, grade, wire or strand construction, nominal dimensions and intended application.</p></article><article><h3>Mechanical properties and finish</h3><p>Give the required strength, elongation, relaxation or coating requirements applicable to this product.</p></article><article><h3>Packaging and handling</h3><p>Share coil or reel dimensions, pack weight and any limitations at your plant or site.</p></article><article><h3>Tests and documentation</h3><p>Agree test methods, reporting, identification and the current certification scope required for the order.</p></article></div></section>'
         body+=f'<section class="wrap cp-product-doc"><a href="/brochures/{brochure}/">{picture("documents/"+brochure,BROCHURES[brochure]["title"]+" cover")}</a><div>{label("Product literature")}<h2>Get into the detail.</h2><p>The supplied literature contains product information and specification tables. Match the selected row and standard to the exact material you intend to order.</p>{action("/brochures/"+brochure+"/","Register to download",True)}{action("/certifications/","Explore certification documents")}</div></section>'
         page('products/'+slug,name,name+' from Essen Steel. Explore the material, specification requirements, product literature and technical enquiry route.',body)

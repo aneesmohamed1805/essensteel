@@ -21,7 +21,7 @@
     if(url.origin!==location.origin||!url.pathname.startsWith('/documents/'))throw new Error('Please contact the sales team for the brochure.');
     status.textContent='Thank you. Your brochure is ready.';
     const area=form.querySelector('.cp-download-result');area.hidden=false;
-    const link=document.createElement('a');link.className='button';link.href=url.pathname+url.search;link.download='';link.textContent='Download your brochure ↓';
+    const link=document.createElement('a');link.className='button';link.href=url.pathname+url.search;link.download='';link.textContent='Download your brochure';
     area.replaceChildren(link);link.focus();
    }catch(error){status.textContent=error.message||'We could not complete your request. Please contact the sales team.';}
    finally{button.disabled=false;}

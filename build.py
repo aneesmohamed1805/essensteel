@@ -4,7 +4,8 @@ import json
 import re
 from pathlib import Path
 from redesign import upgrade_navigation
-from client_updates import main_navigation as client_navigation, finalise_page
+from client_updates import main_navigation as client_navigation, finalise_page, strip_link_arrows
+from client_updates import PRODUCTS as CLIENT_PRODUCTS
 
 root = Path(__file__).parent / 'public'
 nav = [('Products','products'),('Applications','sectors'),('Manufacturing','technology'),('Insights','insights'),('Contact','contact')]
@@ -72,7 +73,7 @@ def page(path,title,description,body):
     logo = '<a href="/" aria-label="Essen Steel home"><img class="logo" src="/assets/logo.webp" alt="Essen Steel" width="156" height="80"></a>'
     target = root / path / 'index.html' if path != '404.html' else root / path
     target.parent.mkdir(parents=True,exist_ok=True)
-    target.write_text(f'''<!doctype html>
+    target.write_text(strip_link_arrows(f'''<!doctype html>
 <html lang="en-GB">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} | Essen Steel</title>
@@ -93,7 +94,7 @@ def page(path,title,description,body):
 <footer class="footer"><div class="wrap"><div class="bar">{logo}<nav aria-label="Footer">{footer_links}</nav></div>
 <div class="row"><span>© 2026 Essen Steel</span><nav aria-label="Company">
 {link('/policies/','Policies')}{link('/certifications/','Certifications')}{link('https://www.linkedin.com/company/essen-steel/','LinkedIn')}{link('/privacy-policy/','Privacy')}{link('/cookies/','Cookies')}</nav></div></div></footer>
-</body></html>''',encoding='utf-8')
+</body></html>'''),encoding='utf-8')
 
 interior_visuals = {
     'about': 'about-editorial', 'technology': 'factory', 'standards': 'hero',
@@ -350,22 +351,29 @@ interior('projects','Project Enquiries','Discuss wire and strand requirements fo
     feature('Start with the design requirement', ['Tell us what you are building, which product the design specifies and what standard applies. Include the project location, procurement stage, quantities and delivery timetable.'], 'infra','infrastructure application','/sectors/','Browse applications'),
     feature('Prepare the procurement package', ['Share inspection or documentation requirements early, especially where a consultant or authority must review the material. Include packaging or handling constraints for staged deliveries.'], 'hero','steel strand','/contact/','Discuss your project')
 ))
-quote_products = ''.join(f'<option>{escape(name)}</option>' for name, *_ in products)
+quote_products = ''.join(f'<option>{escape(product[1])}</option>' for product in CLIENT_PRODUCTS)
 contact_content = f"""
 <div class="contact-grid">
   <section id="quote" class="quote-panel">
     <span class="eyebrow">Sales enquiries</span>
-    <h2 class="rule">Find out more</h2>
-    <p>Tell us what you need. Include the specification and delivery requirements if you have them.</p>
+    <h2 class="rule">Request a Quote</h2>
+    <p>Share the product and specification. Add the quantity, destination and required delivery date where known.</p>
     <form id="quote-form">
       <div class="quote-fields">
-        <label>Name<input name="Name" autocomplete="name" required></label>
-        <label>Company<input name="Company" autocomplete="organization" required></label>
-        <label>Work email<input name="Work email" type="email" autocomplete="email" required></label>
-        <label>Product<select name="Product"><option value="">Select a product</option>{quote_products}<option>Help me choose</option></select></label>
+        <label>Name<input name="Name" autocomplete="name" maxlength="100" required></label>
+        <label>Company<input name="Company" autocomplete="organization" maxlength="180" required></label>
+        <label>Work email<input name="Work email" type="email" autocomplete="email" maxlength="254" required></label>
+        <label>Product<select name="Product" required><option value="">Select a product</option>{quote_products}<option>Help me choose</option></select></label>
+        <label>Quantity, if known<input name="Quantity" placeholder="For example, 10 tonnes or 20 coils" maxlength="100"></label>
+        <label>Delivery destination, if known<input name="Delivery destination" placeholder="Country and city or project location" maxlength="180"></label>
+        <label>Required delivery date, if known<input name="Required delivery date" type="date"></label>
+        <label>Mobile, optional<input name="Mobile" type="tel" autocomplete="tel" maxlength="30" placeholder="Include country code"></label>
       </div>
-      <label>Project or order details<textarea name="Project or order details" rows="5" placeholder="Application, grade or standard, quantity, destination and required date" required></textarea></label>
-      <button class="button" type="submit">Email enquiry →</button>
+      <label>Specification and project details<textarea name="Specification" rows="5" maxlength="4000" placeholder="Application, grade, diameter, construction, coating or governing standard" required></textarea></label>
+      <label class="cp-trap" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <input name="Enquiry type" type="hidden" value="Quote enquiry">
+      <button class="button" type="submit">Send Enquiry →</button>
+      <p class="quote-status" role="status" aria-live="polite"></p>
     </form>
     <noscript><p>Email your enquiry to <a href="mailto:sales@essensteel.com">sales@essensteel.com</a>.</p></noscript>
   </section>
