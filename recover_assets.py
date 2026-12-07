@@ -26,7 +26,8 @@ for item in manifest['documents'] + manifest['images']:
         thumb = base / 'public/assets/documents' / (item['id'] + '.webp')
         thumb.parent.mkdir(parents=True, exist_ok=True)
         from PIL import Image
-        pix = pdf[0].get_pixmap(matrix=fitz.Matrix(1,1), alpha=False)
+        cover_page = 1 if item['id'] == 'uk-cares' else 0
+        pix = pdf[cover_page].get_pixmap(matrix=fitz.Matrix(1,1), alpha=False)
         Image.frombytes('RGB', (pix.width,pix.height), pix.samples).save(thumb, 'WEBP', quality=85)
     else:
         from PIL import Image
