@@ -2,6 +2,7 @@
 from html import escape as e
 import json
 from pathlib import Path
+from tile_imagery import tile_asset,tile_alt
 
 HERE = Path(__file__).parent
 DOCUMENTS = json.loads((HERE/'content/recovered-assets.json').read_text())['documents']
@@ -147,13 +148,13 @@ def rebuild(ctx):
     applications+='<nav class="wrap ed-sector-jumps" aria-label="Applications on this page">'+''.join(f'<a href="#{key}">{title}</a>' for key,title,*_ in ctx['sector_details'])+'</nav>'
     applications+='<div class="wrap ed-sector-chapters">'
     for i,(key,title,asset,copy,product,productlabel) in enumerate(ctx['sector_details']):
-        actual=ctx['image_placements']['sectors'][i+1].split('|')[0]
+        actual=tile_asset('app-'+key)
         extra=''
         if key=='other':
             extra='<ul><li>Fencing wire for mesh, chain-link and barbed-wire processing</li><li>Wire for gabion fabrication and agricultural mesh</li><li>Trellis and vineyard support applications</li><li>Wire formed into garden-cover hoops</li></ul><p>These are downstream applications. Specify the wire Essen supplies separately from the fabricated fence or finished system.</p>'
         elif key=='power':
             extra='<p>For aluminium-clad steel, overhead ground wire or cable armouring requirements, share the full designation and applicable standard so the technical team can identify the product and documentation.</p>'
-        applications+=f'<section id="{key}" class="ed-sector-chapter">{picture(actual,ctx["sector_image_descriptions"][key])}<div>{label("0"+str(i+1)+" / Application")}<h2>{title}</h2><p class="ed-lead">{copy}</p>{extra}<p>{ctx["sector_context"][key]}</p>{action("/products/"+product+"/",productlabel)}</div></section>'
+        applications+=f'<section id="{key}" class="ed-sector-chapter">{picture(actual,tile_alt("app-"+key))}<div>{label("0"+str(i+1)+" / Application")}<h2>{title}</h2><p class="ed-lead">{copy}</p>{extra}<p>{ctx["sector_context"][key]}</p>{action("/products/"+product+"/",productlabel)}</div></section>'
     applications+='</div>'+resource_band('From application to specification','The literature provides a starting point. Confirm the current grade, construction and dimensions with your project team.','lrpc-brochure')
     page('sectors','Industries and Applications','Explore steel wire and strand in construction, infrastructure, power, telecoms, agriculture, fencing, engineering and bedding.',applications)
 
@@ -171,12 +172,12 @@ def rebuild(ctx):
     home+=ctx['factory'].replace('Wire drawing, stranding and quality checks support the production of steel wire and strand for a range of applications.','Explore the surface treatment technologies, resource considerations and published policies behind Essen’s manufacturing approach.').replace('href="/technology/"','href="/sustainability/"')
     home+='<section class="wrap ed-space">'+heading('Our products','The right material.<br>For the next operation.')+'<div class="ed-home-products">'
     for i,(name,key,desc,uses) in enumerate(ctx['products']):
-        asset=ctx['image_placements'][''][i].split('|')[0]
-        home+=f'<a href="/products/{key}/">{picture(asset,uses+" material or application")}<div><span>0{i+1}</span><h3>{e(name)}</h3><span aria-hidden="true">↗</span></div></a>'
+        asset=tile_asset(key)
+        home+=f'<a href="/products/{key}/">{picture(asset,tile_alt(key))}<div><span>0{i+1}</span><h3>{e(name)}</h3><span aria-hidden="true">↗</span></div></a>'
     home+='</div></section>'
     home+='<section class="wrap ed-space">'+heading('Applications','Material within<br>the wider system.')+'<div class="ed-home-applications">'
     for title,slug,asset in [('Infrastructure','infra','home-infra'),('Power transmission','power','home-power'),('Bedding','bedding','home-bedding')]:
-        home+=f'<a href="/sectors/#{slug}">{picture(asset,title+" application")}<span>{title} ↗</span></a>'
+        home+=f'<a href="/sectors/#{slug}">{picture(tile_asset("app-"+slug),tile_alt("app-"+slug))}<span>{title} ↗</span></a>'
     home+='</div>'+action('/sectors/','Explore all industries & applications')+'</section>'
     home+='<section class="wrap ed-home-evidence"><div>'+label('Knowledge & evidence')+'<h2>Find the information<br>behind the decision.</h2><p>Company and product literature, policy commitments and certificate records, organised for your review.</p>'+action('/downloads/','Explore the document centre',True)+'</div><div class="ed-home-covers">'+''.join(f'<a href="/documents/{id}.pdf">{picture("documents/"+id,title+" cover")}<span>{title} ↓</span></a>' for id,title in [('company-brochure','Company brochure'),('lrpc-brochure','LRPC brochure')])+'</div></section>'
     home+='<section class="wrap ed-home-dual"><div>'+label('Technical collaboration')+'<h2>Product data.<br>Project requirements.</h2><p>Bring the standard, grade, dimensions and evidence your design calls for.</p>'+action('/downloads/','Technical resources')+'</div><div>'+label('Partnership & supply')+'<h2>A better supply<br>conversation.</h2><p>Discuss quantities, packaging, destination and the delivery window.</p>'+action('/partnership/','Work with us')+'</div></section>'

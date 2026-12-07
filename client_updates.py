@@ -6,6 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from urllib.parse import quote
 from redesign import hero,heading,label,action,picture,endnote
+from tile_imagery import tile_asset,tile_alt
 
 HERE=Path(__file__).parent
 SUPPLIED=json.loads((HERE/'content/client-documents.json').read_text())
@@ -252,7 +253,7 @@ def rebuild(ctx):
         catalogue+='<section class="wrap ed-space">'+heading('Product families',group)+'<div class="ed-product-grid">'
         for slug,name,category,desc,brochure,img in PRODUCTS:
             if category!=group:continue
-            catalogue+=f'<article><a class="ed-product-image" href="/products/{slug}/">{picture(img,name+" product or manufacturing detail")}</a><div><h2>{e(name)}</h2><p>{desc}</p>{action("/products/"+slug+"/","Explore product")}</div></article>'
+            catalogue+=f'<article><a class="ed-product-image" href="/products/{slug}/">{picture(tile_asset(slug),tile_alt(slug))}</a><div><h2>{e(name)}</h2><p>{desc}</p>{action("/products/"+slug+"/","Explore product")}</div></article>'
         catalogue+='</div></section>'
     catalogue+='<div id="markets">'+map_block()+'</div>'
     page('products','Steel Wire and Strand Products','Explore Essen Steel LRPC strand, PC wire, ACSR core, aluminium-clad wire, cable armouring, galvanised wire and industrial products.',catalogue)

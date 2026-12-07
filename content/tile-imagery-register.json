@@ -1,0 +1,222 @@
+[
+  {
+    "key": "pc",
+    "title": "LRPC strand stock with a concrete road viaduct in warm morning light",
+    "asset": "public/assets/tiles/pc-v1.webp",
+    "sha256": "e7acd85b88b58239591d174381eeec052cbe4b6d756e05f25190464159fc8407",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "pc-wire",
+    "title": "PC prestressing wire product",
+    "asset": "public/assets/tiles/pc-wire-v1.webp",
+    "sha256": "5cec529a94369156a473c15767d1b6407dfb219cae13eaf788de8c4249ee4efb",
+    "status": "In Review",
+    "provenance": "AI-assisted photographic enhancement from an authentic brochure image; original preserved",
+    "reference": "public/assets/essen/pc-wire-coils.webp",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "acsr",
+    "title": "ACSR steel core wire and strand product",
+    "asset": "public/assets/tiles/acsr-v1.webp",
+    "sha256": "ec0944a412d3015eb91d95f9bd6dad5db0720d291f7565b3c0867d6c9cc4fc17",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "as-wire",
+    "title": "aluminium-clad steel wire product",
+    "asset": "public/assets/tiles/as-wire-v1.webp",
+    "sha256": "4893f7cedf3ef82a686d369f3fee0f0b308db7116a5a224c0dd6a89952992007",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "cable-armouring",
+    "title": "galvanised cable armouring wire product",
+    "asset": "public/assets/tiles/cable-armouring-v1.webp",
+    "sha256": "060788ae2fb66039ec8bb4126470e4c52864a30c616ddb99fd9a24d2a8b494b5",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "submarine-armouring",
+    "title": "submarine cable armouring wire product",
+    "asset": "public/assets/tiles/submarine-armouring-v1.webp",
+    "sha256": "4119dfe1cd9e061e346c128ac9cb8c07a36747bdb79f88efbc604341944e8d50",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "galv",
+    "title": "hot-dip galvanised steel wire product",
+    "asset": "public/assets/tiles/galv-v1.webp",
+    "sha256": "bc27b18178ca8fbcf18d029582dea770b1ed241f462ec71cc41d2e8e4c53d685",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "cold-drawn",
+    "title": "cold drawn steel wire product",
+    "asset": "public/assets/tiles/cold-drawn-v1.webp",
+    "sha256": "3c756a65dc9aaf58130a47d2f9806c483032fc6cb7a14561ac7850145ac5fdd0",
+    "status": "In Review",
+    "provenance": "AI-assisted photographic enhancement from an authentic brochure image; original preserved",
+    "reference": "public/assets/essen/cold-drawn-coil.webp",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "spring",
+    "title": "mattress spring wire product",
+    "asset": "public/assets/tiles/spring-v1.webp",
+    "sha256": "a762ece9f7402fa6c92e25820fd0add5c2c044c108ff903b89ed2c27db0bfe9c",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "duct",
+    "title": "duct wire product",
+    "asset": "public/assets/tiles/duct-v1.webp",
+    "sha256": "c850f5e51c4939ce83c38869400ebcf39526420c60d13b0007e2427bfdbe76bc",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "special",
+    "title": "specialist industrial wires product",
+    "asset": "public/assets/tiles/special-v1.webp",
+    "sha256": "08ade4a7a1ceeeb4af00fdeeb0eda4860830db56b4b3cb7de778055c9af466b2",
+    "status": "In Review",
+    "provenance": "AI-assisted photographic enhancement from an authentic brochure image; original preserved",
+    "reference": "public/assets/essen/wire-takeup-detail.webp",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-infra",
+    "title": "infrastructure application",
+    "asset": "public/assets/tiles/app-infra-v1.webp",
+    "sha256": "56c89203815c03ba650f76400e82c7e85611864f05c69a53c97b3b89415d9fc0",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-construction",
+    "title": "construction application",
+    "asset": "public/assets/tiles/app-construction-v1.webp",
+    "sha256": "2c1e836b8cd029ae953fdd00198ddbb9ad1cc29d6073ac811f8e24d66fb8af31",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-power",
+    "title": "power transmission application",
+    "asset": "public/assets/tiles/app-power-v1.webp",
+    "sha256": "3ec76faa6a695b292a9353e440130822426fbde6d9d11a3008c6ec9641e18476",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-telecommunications",
+    "title": "telecommunications and cable installation application",
+    "asset": "public/assets/tiles/app-telecommunications-v1.webp",
+    "sha256": "cfacdbc70f960ff69987771478f39f8632c69d3cd50fbb5e96a4d04e5cd4cf53",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-other",
+    "title": "agriculture and fencing application",
+    "asset": "public/assets/tiles/app-other-v1.webp",
+    "sha256": "e0c4a6c89232ce75d9f16a4dda5dd084587a9d575a241349678bd2b5b908fe41",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-manufacturing",
+    "title": "industrial manufacturing application",
+    "asset": "public/assets/tiles/app-manufacturing-v1.webp",
+    "sha256": "e1ec8e99815bd586a36319d9bea2e7d3a2816d8fbb4316d8806a7202dbe62028",
+    "status": "In Review",
+    "provenance": "AI-assisted photographic enhancement from an authentic brochure image; original preserved",
+    "reference": "public/assets/essen/drawing-factory.webp",
+    "dimensions": [
+      1440,
+      960
+    ]
+  },
+  {
+    "key": "app-bedding",
+    "title": "bedding application",
+    "asset": "public/assets/tiles/app-bedding-v1.webp",
+    "sha256": "7d27a564ecf04cbc4a992cc50e9f764f9c8fef55bebf19994f3d0d5a4cac9073",
+    "status": "In Review",
+    "provenance": "AI-created application scene; not a photograph of a named project or facility",
+    "dimensions": [
+      1440,
+      960
+    ]
+  }
+]
