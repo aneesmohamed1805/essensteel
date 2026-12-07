@@ -35,13 +35,43 @@
   control('−',()=>map.setZoom(Math.max(3,(map.getZoom()||15)-1))).setAttribute('aria-label','Zoom out');
   control('Traffic',button=>{const enabled=!traffic.getMap();traffic.setMap(enabled?map:null);button.setAttribute('aria-pressed',String(enabled));},true);
   const satellite=control('Satellite',button=>{const enabled=map.getMapTypeId()!=='satellite';map.setMapTypeId(enabled?'satellite':'roadmap');button.setAttribute('aria-pressed',String(enabled));},true);
-  control('Reset',()=>{map.setCenter(position);map.setZoom(15);map.setMapTypeId('roadmap');satellite.setAttribute('aria-pressed','false');});
+  control('Reset',()=>{lines.forEach(line=>line.setMap(null));lines=[];map.setCenter(position);map.setZoom(15);map.setMapTypeId('roadmap');satellite.setAttribute('aria-pressed','false');});
   map.controls[google.maps.ControlPosition.TOP_LEFT].push(toolbar);
+  const planner=document.createElement('form');planner.className='essen-route-planner';
+  planner.innerHTML='<label for="essen-route-origin">Directions to Essen Steel</label><input id="essen-route-origin" name="origin" type="text" maxlength="240" placeholder="Enter your starting address" required autocomplete="off"><div class="essen-route-actions"><button type="submit">Show route</button><button type="button" data-locate>Use my location</button></div><p role="status" aria-live="polite"></p><a data-navigation target="_blank" rel="noopener">Start navigation in Google Maps</a>';
+  section.querySelector('.contact-location-copy').append(planner);
+  const input=planner.querySelector('input'),status=planner.querySelector('[role=status]'),navigation=planner.querySelector('[data-navigation]');
+  const external=section.querySelector('[data-map-directions]');
+  navigation.href=external.href;
+  let lines=[],busy=false;
+  async function plan(origin){
+   if(busy)return;busy=true;planner.querySelectorAll('button').forEach(b=>b.disabled=true);status.textContent='Finding your driving route…';
+   try{
+    const {Route}=await google.maps.importLibrary('routes');
+    const {routes}=await Route.computeRoutes({origin,destination:'places/ChIJ4RWZraL_Xj4RP_OsyJmDb2Y',travelMode:'DRIVING',routingPreference:'TRAFFIC_AWARE',fields:['path','distanceMeters','durationMillis','viewport','warnings']});
+    const route=routes?.[0];if(!route?.path?.length)throw new Error('No route');
+    lines.forEach(line=>line.setMap(null));
+    lines=[new google.maps.Polyline({map,path:route.path,strokeColor:'#e85b08',strokeOpacity:1,strokeWeight:6})];
+    const bounds=new google.maps.LatLngBounds();route.path.forEach(point=>bounds.extend(point));map.fitBounds(bounds,70);
+    const mins=Math.max(1,Math.round(route.durationMillis/60000));
+    status.textContent=(route.distanceMeters/1000).toFixed(1)+' km · About '+(mins>=60?Math.floor(mins/60)+' hr '+mins%60+' min':mins+' min')+' driving. Travel time may change.';
+    if(route.warnings?.length)status.textContent+=' '+route.warnings.join(' ');
+    const url=new URL(external.href);url.searchParams.set('origin',typeof origin==='string'?origin:origin.lat+','+origin.lng);url.searchParams.set('travelmode','driving');url.searchParams.set('dir_action','navigate');navigation.href=url.href;
+   }catch{status.textContent='We couldn’t calculate this route. Try a more specific address, or continue in Google Maps.';}
+   finally{busy=false;planner.querySelectorAll('button').forEach(b=>b.disabled=false);}
+  }
+  planner.addEventListener('submit',event=>{event.preventDefault();const origin=input.value.trim();if(origin)plan(origin);});
+  planner.querySelector('[data-locate]').addEventListener('click',()=>{
+   if(!navigator.geolocation){status.textContent='Location is unavailable. Enter your starting address instead.';return;}
+   status.textContent='Allow location access to find your route.';
+   navigator.geolocation.getCurrentPosition(location=>{input.value='My current location';plan({lat:location.coords.latitude,lng:location.coords.longitude});},()=>{status.textContent='Your location wasn’t available. Enter your starting address instead.';},{timeout:12000,maximumAge:60000});
+  });
+  external.addEventListener('click',event=>{event.preventDefault();planner.scrollIntoView({behavior:'smooth',block:'center'});input.focus({preventScroll:true});});
   const content=document.createElement('div');
   content.className='essen-map-info';
   const title=document.createElement('strong');title.textContent='Essen Steel Industry LLC';
   const address=document.createElement('p');address.textContent='Kizad A · Al Taweelah · Abu Dhabi, UAE';
-  const directions=document.createElement('a');directions.href=section.querySelector('[data-map-directions]').href;directions.target='_blank';directions.rel='noopener';directions.textContent='Get directions';
+  const directions=document.createElement('a');directions.href=section.querySelector('[data-map-directions]').href;directions.target='_blank';directions.rel='noopener';directions.textContent='Get directions';directions.addEventListener('click',event=>{event.preventDefault();external.click();});
   content.append(title,address,directions);
   const info=new google.maps.InfoWindow({content,position});
   class EssenPin extends google.maps.OverlayView{
