@@ -225,6 +225,9 @@ def finalise_page(body,path=''):
     }
     for old,new,alt in refresh.get(path,[]):
         body=re.sub(r'<img\b[^>]*src="/assets/'+re.escape(old)+r'\.webp"[^>]*>',lambda m:re.sub(r'alt="[^"]*"','alt="'+e(alt,quote=True)+'"',m[0].replace('/assets/'+old+'.webp','/assets/'+new+'.webp')),body)
+    if path=='contact':
+        from contact_map import contact_map
+        body=body.replace('<div class="catalogue-guide">',contact_map()+'<div class="catalogue-guide">',1)
     # Company scenes use real photographs supplied in the December image folder.
     company = {
       'about':[('refresh/about-stock-v1','company/exterior-v2','Essen Steel factory exterior and entrance')],
@@ -350,6 +353,7 @@ def rebuild(ctx):
 
     # Keep the contact layout; accurately describe the brochure data handling.
     privacy='<section class="wrap ed-space cp-privacy">'+label('Privacy')+'<h1>Your information.</h1><p>Essen Steel receives the details you provide when you send an enquiry or register for product literature. Brochure registration asks for your name, company, email address, mobile number including country code, country and selected brochure.</p><p>These details are used to fulfil the request and respond to relevant product enquiries. Registration does not subscribe you to a marketing newsletter.</p><p>For questions about your information, contact <a href="mailto:sales@essensteel.com">sales@essensteel.com</a>.</p></section>'
+    privacy+='<section class="wrap ed-space cp-privacy"><h2>Maps and directions.</h2><p>The contact page displays a map provided by Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a> applies to that service. Directions open Google Maps.</p></section>'
     page('privacy-policy','Privacy Information','Information about enquiry and brochure registration details provided to Essen Steel.',privacy)
     (HERE/'content/product-register.json').write_text(json.dumps([dict(name=name,url='/products/'+slug+'/',category=cat,description=desc,brochure='/brochures/'+brochure+'/',profile=PROFILES[slug],image='/assets/'+image+'.webp',status='In Review',evidence='Client-supplied product literature; confirm exact order data and current scope') for slug,name,cat,desc,brochure,image in PRODUCTS],indent=2))
     (HERE/'content/document-register.json').write_text(json.dumps(DOCUMENTS,indent=2))

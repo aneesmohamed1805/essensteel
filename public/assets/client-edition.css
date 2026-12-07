@@ -163,3 +163,20 @@ img[src^="/assets/company/"]{filter:brightness(1.055) contrast(1.07) saturate(.9
 .cp-product-evidence figure img{height:auto;aspect-ratio:3/2;object-fit:cover;background:#ecece8}
 .cp-product-evidence .cp-product-cross-section img{object-fit:contain;max-width:280px;background:#151515}
 .cp-product-evidence figure img[src^="/assets/essen/"]{filter:brightness(1.04) contrast(1.055) saturate(.94)}
+
+/* Contact location: Essen framing, original Google attribution kept visible. */
+.contact-location{display:grid;grid-template-columns:minmax(260px,.85fr) 1.7fr;background:#161817;margin:5rem 0;isolation:isolate}
+.contact-location-copy{padding:clamp(1.6rem,3vw,3.2rem);color:#fff;display:flex;flex-direction:column;align-items:flex-start}
+.contact-location-copy .eyebrow{color:#f59b58}.contact-location-copy h2{font-size:clamp(2rem,3.4vw,3rem);line-height:1.12;margin:1rem 0 1.5rem}
+.contact-location-copy p,.contact-location-copy address{font-size:.95rem;line-height:1.65;color:#deded9;font-style:normal}
+.contact-location-copy address{padding:1.2rem 0;border-block:1px solid #ffffff26;width:100%}
+.contact-location-actions{display:flex;flex-direction:column;gap:1.25rem;margin-top:auto;padding-top:1.5rem;align-items:flex-start}
+.contact-location-actions>a:not(.button){color:#f59b58;font-weight:600}.contact-location a{text-decoration:none!important}.contact-location a:hover{color:#f8b786}.contact-location a.button:hover{color:#111}
+.contact-location-map{position:relative;min-height:560px;background:#e8e6e0;overflow:hidden}
+.contact-location-map iframe{width:100%;height:100%;min-height:560px;display:block}
+.contact-location-map iframe[hidden]{display:none}
+.contact-map-canvas{position:absolute;inset:0;opacity:0}.contact-map-canvas.is-ready{opacity:1}.contact-map-canvas[hidden]{display:none}
+.essen-map-pin{position:absolute;transform:translate(-50%,-100%);border:0;border-bottom:4px solid #ff6b00;padding:10px 12px;background:#fff;box-shadow:0 5px 20px #0003;cursor:pointer}
+.essen-map-pin::after{content:"";position:absolute;top:100%;left:calc(50% - 8px);border:8px solid transparent;border-top-color:#ff6b00}.essen-map-pin img{display:block;width:110px;height:auto;filter:none}
+.essen-map-info{font-family:Exo,sans-serif;color:#181b19;padding:.35rem;max-width:240px}.essen-map-info strong{font-size:1rem}.essen-map-info p{font-size:.85rem;line-height:1.5}.essen-map-info a{color:#ad4500;font-weight:600;text-decoration:none}
+@media(max-width:760px){.contact-location{grid-template-columns:1fr;margin:3rem 0}.contact-location-copy{padding:1.7rem}.contact-location-map,.contact-location-map iframe{min-height:420px;height:420px}.contact-location-copy h2 br{display:none}}
