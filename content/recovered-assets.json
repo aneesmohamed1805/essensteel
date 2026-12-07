@@ -1,0 +1,181 @@
+{
+  "documents": [
+    {
+      "id": "company-brochure",
+      "title": "Company brochure",
+      "category": "brochures",
+      "source": "https://www.essensteel.com/wp-content/uploads/2024/05/Essen-Corporate-Brochure_11.pdf",
+      "legacy": "/wp-content/uploads/2024/05/Essen-Corporate-Brochure_11.pdf",
+      "destination": "public/documents/company-brochure.pdf",
+      "scope": "40 pages · company and product range",
+      "note": "Brochure hosted since May 2024. Contains historic capacity and certification references."
+    },
+    {
+      "id": "lrpc-brochure",
+      "title": "LRPC strand brochure",
+      "category": "brochures",
+      "source": "https://www.essensteel.com/wp-content/uploads/2024/05/Essen_LRPC-Brochure-Approved-31-aug-2021.pdf",
+      "legacy": "/wp-content/uploads/2024/05/Essen_LRPC-Brochure-Approved-31-aug-2021.pdf",
+      "destination": "public/documents/lrpc-brochure.pdf",
+      "scope": "16 pages · prestressing strand",
+      "note": "Filename identifies an approved edition dated 31 August 2021. Confirm specifications for the order."
+    },
+    {
+      "id": "quality-policy",
+      "title": "Quality Policy",
+      "category": "policies",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/QUALITY-POLICY-ESSEN-FINAL.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/QUALITY-POLICY-ESSEN-FINAL.pdf",
+      "destination": "public/documents/quality-policy.pdf",
+      "scope": "Quality management",
+      "note": "Published policy copy. Confirm latest controlled revision with Essen."
+    },
+    {
+      "id": "ehs-policy",
+      "title": "Environment, Health & Safety Policy",
+      "category": "policies",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/EHS-POLICY-ESSEN-FINAL-2019.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/EHS-POLICY-ESSEN-FINAL-2019.pdf",
+      "destination": "public/documents/ehs-policy.pdf",
+      "scope": "Environment and workplace safety",
+      "note": "Filename identifies 2019. Confirm latest controlled revision with Essen."
+    },
+    {
+      "id": "energy-policy",
+      "title": "Energy Policy",
+      "category": "policies",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2024/05/Energy-Policy-2024.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2024/05/Energy-Policy-2024.pdf",
+      "destination": "public/documents/energy-policy.pdf",
+      "scope": "Energy management",
+      "note": "Filename identifies 2024. Confirm latest controlled revision with Essen."
+    },
+    {
+      "id": "dcl-astm",
+      "title": "DCL · ASTM A416/A416M:17a",
+      "category": "product-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020721-2021-Signed-15.70-INCLUDED-ASTM-A416.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020721-2021-Signed-15.70-INCLUDED-ASTM-A416.pdf",
+      "destination": "public/documents/dcl-astm.pdf",
+      "scope": "CL19020721 · low-relaxation seven-wire strand",
+      "note": "Historical certificate · expired 26 November 2021. Issuer: Dubai Central Laboratory, Dubai Municipality."
+    },
+    {
+      "id": "dcl-bs",
+      "title": "DCL · BS 5896:1980 Amd. 1",
+      "category": "product-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020722-2021-15.7-INCLUDED-BS-5896-1980-AMD1.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/CL19020722-2021-15.7-INCLUDED-BS-5896-1980-AMD1.pdf",
+      "destination": "public/documents/dcl-bs.pdf",
+      "scope": "CL19020722 · prestressing strand",
+      "note": "Historical certificate · expired 26 November 2021. Issuer: Dubai Central Laboratory, Dubai Municipality."
+    },
+    {
+      "id": "iso-9001",
+      "title": "ISO 9001:2015",
+      "category": "management-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-9001-2015.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-9001-2015.pdf",
+      "destination": "public/documents/iso-9001.pdf",
+      "scope": "Quality management · TÜV SÜD",
+      "note": "Historical certificate · expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document."
+    },
+    {
+      "id": "iso-14001",
+      "title": "ISO 14001:2015",
+      "category": "management-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-14001-2015.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-14001-2015.pdf",
+      "destination": "public/documents/iso-14001.pdf",
+      "scope": "Environmental management · TÜV SÜD",
+      "note": "Historical certificate · expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document."
+    },
+    {
+      "id": "iso-45001",
+      "title": "ISO 45001:2018",
+      "category": "management-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-45001-2018.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/ESSEN-45001-2018.pdf",
+      "destination": "public/documents/iso-45001.pdf",
+      "scope": "Occupational health and safety · TÜV SÜD",
+      "note": "Historical certificate · expired 23 June 2022. Scope covers manufacture and supply of the wire and strand types listed in the document."
+    },
+    {
+      "id": "uk-cares",
+      "title": "UK CARES approval pack",
+      "category": "product-certificates",
+      "source": "https://www.essensteel.com/wp-content/uploads/bsk-pdf-manager/2022/05/UK-CARES.pdf",
+      "legacy": "/wp-content/uploads/bsk-pdf-manager/2022/05/UK-CARES.pdf",
+      "destination": "public/documents/uk-cares.pdf",
+      "scope": "Product conformity and quality management",
+      "note": "Historical pack · product approval expired 31 December 2021; management-system approval expired 12 January 2024. Issuer: UK CARES."
+    }
+  ],
+  "images": [
+    {
+      "id": "about-vision-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-vision-thumb.webp",
+      "destination": "public/assets/original/about-vision-thumb.webp"
+    },
+    {
+      "id": "about-plant-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-plant-thumb.webp",
+      "destination": "public/assets/original/about-plant-thumb.webp"
+    },
+    {
+      "id": "about-people-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/about-people-thumb.webp",
+      "destination": "public/assets/original/about-people-thumb.webp"
+    },
+    {
+      "id": "technology-e-phos-thumb-a",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-e-phos-thumb-a.webp",
+      "destination": "public/assets/original/technology-e-phos-thumb-a.webp"
+    },
+    {
+      "id": "technology-e-phos-thumb-b",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-e-phos-thumb-b.webp",
+      "destination": "public/assets/original/technology-e-phos-thumb-b.webp"
+    },
+    {
+      "id": "technology-green-side-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-green-side-thumb.webp",
+      "destination": "public/assets/original/technology-green-side-thumb.webp"
+    },
+    {
+      "id": "technology-safety-first-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-safety-first-thumb.webp",
+      "destination": "public/assets/original/technology-safety-first-thumb.webp"
+    },
+    {
+      "id": "technology-low-relaxation-line-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-low-relaxation-line-thumb.webp",
+      "destination": "public/assets/original/technology-low-relaxation-line-thumb.webp"
+    },
+    {
+      "id": "technology-aluminimum-cladding-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-aluminimum-cladding-thumb.webp",
+      "destination": "public/assets/original/technology-aluminimum-cladding-thumb.webp"
+    },
+    {
+      "id": "technology-stranding-line-thumb",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/technology-stranding-line-thumb.webp",
+      "destination": "public/assets/original/technology-stranding-line-thumb.webp"
+    },
+    {
+      "id": "standards-testing-facility-thumb-a",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-a.webp",
+      "destination": "public/assets/original/standards-testing-facility-thumb-a.webp"
+    },
+    {
+      "id": "standards-testing-facility-thumb-b",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-b.webp",
+      "destination": "public/assets/original/standards-testing-facility-thumb-b.webp"
+    },
+    {
+      "id": "standards-testing-facility-thumb-c",
+      "source": "https://www.essensteel.com/wp-content/uploads/2022/05/standards-testing-facility-thumb-c.webp",
+      "destination": "public/assets/original/standards-testing-facility-thumb-c.webp"
+    }
+  ]
+}
