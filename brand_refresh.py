@@ -32,11 +32,11 @@ def replace_section(body,classes,replacement):
 
 def page_content(body,path):
  if path=='':
-  intro='''<section class="wrap ed-home-intro"><div><span class="eyebrow">Made in the Emirates</span><h2>Made here.<br><span>For the world ahead.</span></h2></div><div><p class="ed-lead">Wire and strand for the structures, networks and industries people depend on.</p><p>From KIZAD in Abu Dhabi, Essen brings manufacturing capability, technical collaboration and attention to the production process into every customer conversation.</p>'''+cta('/about/','Discover Essen Steel')+'</div></section>'
+  intro='''<section class="wrap ed-home-intro"><div><span class="eyebrow">Made in the Emirates</span><h2>Made here.<br> <span>For the world ahead.</span></h2></div><div><p class="ed-lead">Wire and strand for the structures, networks and industries people depend on.</p><p>From KIZAD in Abu Dhabi, Essen brings manufacturing capability, technical collaboration and attention to the production process into every customer conversation.</p>'''+cta('/about/','Discover Essen Steel')+'</div></section>'
   body=replace_section(body,'wrap ed-home-intro',intro)
   body=body.replace('Resource Efficiency<br>in Wire Production','Responsibility,<br>in the making.')
   body=body.replace('Explore the surface treatment technologies, resource considerations and published policies behind Essen’s manufacturing approach.','Mechanical descaling and controlled surface treatment prepare the wire. Galva Green brings a chemical-free galvanising approach designed for lower environmental impact and lower heat input than conventional processing.')
-  body=body.replace('Our Manufacturing</a>','Explore green manufacturing</a>')
+  body=body.replace('Our Manufacturing','Explore green manufacturing')
   body=body.replace('lower heat input than conventional processing.</p>','lower heat input than conventional processing.</p><p class="brand-home-solar">The next step: a <strong>2.3 MWp</strong> rooftop solar agreement with Emerge, expected to meet around <strong>8%</strong> of facility electricity requirements.</p>',1)
   body=body.replace('Discuss quantities, packaging, destination and the delivery window.','Plan quantities, packaging and delivery from Essen’s KIZAD base, close to Khalifa Port and regional road networks.')
  if path=='sustainability':

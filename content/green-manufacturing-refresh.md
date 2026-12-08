@@ -1,6 +1,6 @@
 # Corporate story refresh - 8 December 2026
 
-Environment: GitHub `review` / Cloudflare Pages `essensteel-git-review`. Status: Implemented, visual verification pending. Production is unchanged.
+Environment: GitHub `review` / Cloudflare Pages `essensteel-git-review`. Status: Verified in the Cloudflare review environment. Production is unchanged.
 
 The home slider is recomposed into six stories: product purpose, Made in the Emirates, green manufacturing, overhead power, downstream manufacture and KIZAD connectivity. Existing page layouts, application tiles, document routes and enquiry forms are retained. The attached `essen-fav.ai` supplies the favicon artwork; its geometry is preserved in SVG, ICO and PNG sizes.
 
@@ -21,4 +21,4 @@ ISO 50001 scope and validity and product-specific environmental statements remai
 
 ## Validation
 
-Static site verification: 43 pages, 28 documents, nine brochure registration routes, metadata, internal links, anchors, staging noindex and redirects passed. Brochure and enquiry endpoint regression checks passed with all email delivery mocked. Visual verification is recorded below after the Cloudflare review deployment.
+Static site verification: 43 pages, 28 documents, nine brochure registration routes, metadata, internal links, anchors, staging noindex and redirects passed. Brochure and enquiry endpoint regression checks passed with all email delivery mocked. Visual verification completed on the deployed review site: opening, Emirati production and green-manufacturing slides; desktop solar block; 390px mobile homepage, trigger-based navigation, solar block and KIZAD connectivity. Mobile checks returned scroll width equal to viewport width (390px). Navigation expanded and closed correctly. A final copy-spacing adjustment and the green-block CTA label were polished after this review.
