@@ -1,9 +1,9 @@
 [
   {
     "url": "/",
-    "title": "Steel Wire and Strand Manufacturer in the UAE | Essen Steel",
-    "description": "Explore Essen Steel products, manufacturing technology, brochures, policies and certification documents. Made in the Emirates for infrastructure, energy and industry.",
-    "h1": "Steel Wire. Steel Strand.",
+    "title": "Steel Wire & Strand | Made in the Emirates | Essen Steel",
+    "description": "Steel wire and strand made in the Emirates. Explore Essen Steel products, green manufacturing and supply from KIZAD, Abu Dhabi.",
+    "h1": "Steel wire.Steel strand.",
     "status": "In Review",
     "environment": "Cloudflare Pages review",
     "internal_links": [
@@ -75,7 +75,6 @@
       "/assets/company/stock-v2.webp",
       "/assets/company/strand-v2.webp",
       "/assets/polish/documentation-v1.webp",
-      "/assets/outline.png",
       "/assets/polish/bridge-pc-v1.webp",
       "/assets/sliders/power-v1.webp",
       "/assets/sliders/other-v1.webp",
@@ -177,7 +176,7 @@
     "url": "/technology/",
     "title": "Manufacturing and Technology | Essen Steel",
     "description": "Explore Essen Steel wire drawing, E-Phos treatment, low-relaxation strand, aluminium cladding, stranding and responsible manufacturing.",
-    "h1": "The process behindthe performance.",
+    "h1": "Emirati manufacturing.Engineered around the material.",
     "status": "In Review",
     "environment": "Cloudflare Pages review",
     "internal_links": [
@@ -262,8 +261,8 @@
   },
   {
     "url": "/news/",
-    "title": "News and Insights | Essen Steel",
-    "description": "Explore Essen Steel technical reading, company updates and opportunities to connect with the team.",
+    "title": "Company News and Technical Insights | Essen Steel",
+    "description": "Follow Essen Steel company news, including the Emerge rooftop solar agreement, and explore practical material and manufacturing insights.",
     "h1": "Company perspectives.Technical knowledge.",
     "status": "In Review",
     "environment": "Cloudflare Pages review",
@@ -316,6 +315,7 @@
       "/sectors/#telecommunications",
       "/standards/",
       "/sustainability/",
+      "/sustainability/#solar-agreement",
       "/technology/"
     ],
     "images": [
@@ -505,9 +505,9 @@
   },
   {
     "url": "/sustainability/",
-    "title": "Green Manufacturing and Product Environmental Information | Essen Steel",
-    "description": "Explore Essen Steel\u2019s process technology, ISO 50001 energy management and product-specific environmental verification statements.",
-    "h1": "Responsibility withinthe production process.",
+    "title": "Green Manufacturing | Processes, Energy and Solar | Essen Steel",
+    "description": "Explore Essen Steel mechanical descaling, E-Phos, Galva Green, ISO 50001 energy management and the planned Emerge rooftop solar project.",
+    "h1": "Responsibility,in the making.",
     "status": "In Review",
     "environment": "Cloudflare Pages review",
     "internal_links": [
@@ -538,6 +538,7 @@
       "/insights/pc-strand/",
       "/markets/",
       "/news/",
+      "/news/#emerge-solar",
       "/partnership/",
       "/policies/",
       "/policies/#energy",
@@ -1676,8 +1677,8 @@
   },
   {
     "url": "/markets/",
-    "title": "International Markets | Essen Steel | Essen SteelFijiTanzaniaWestern SaharaCanadaUnited States of AmericaKazakhstanUzbekistanPapua New GuineaIndonesiaArgentinaChileDemocratic Republic of the CongoSomaliaKenyaSudanChadHaitiDominican RepublicRussiaThe BahamasFalkland IslandsNorwayGreenlandFrench Southern and Antarctic LandsEast TimorSouth AfricaLesothoMexicoUruguayBrazilBoliviaPeruColombiaPanamaCosta RicaNicaraguaHondurasEl SalvadorGuatemalaBelizeVenezuelaGuyanaSurinameFranceEcuadorPuerto RicoJamaicaCubaZimbabweBotswanaNamibiaSenegalMaliMauritaniaBeninNigerNigeriaCameroonTogoGhanaIvory CoastGuineaGuinea-BissauLiberiaSierra LeoneBurkina FasoCentral African RepublicRepublic of the CongoGabonEquatorial GuineaZambiaMalawiMozambiqueEswatiniAngolaBurundiIsraelLebanonMadagascarPalestineThe GambiaTunisiaAlgeriaJordanUnited Arab EmiratesQatarKuwaitIraqOmanVanuatuCambodiaThailandLaosMyanmarVietnamNorth KoreaSouth KoreaMongoliaIndiaBangladeshBhutanNepalPakistanAfghanistanTajikistanKyrgyzstanTurkmenistanIranSyriaArmeniaSwedenBelarusUkrainePolandAustriaHungaryMoldovaRomaniaLithuaniaLatviaEstoniaGermanyBulgariaGreeceTurkeyAlbaniaCroatiaSwitzerlandLuxembourgBelgiumNetherlandsPortugalSpainIrelandNew CaledoniaSolomon IslandsNew ZealandAustraliaSri LankaPeople's Republic of ChinaTaiwanItalyDenmarkUnited KingdomIcelandAzerbaijanGeorgiaPhilippinesMalaysiaBruneiSloveniaFinlandSlovakiaCzech RepublicEritreaJapanParaguayYemenSaudi ArabiaTurkish Republic of Northern CyprusCyprusMoroccoEgyptLibyaEthiopiaDjiboutiSomalilandUgandaRwandaBosnia and HerzegovinaNorth MacedoniaSerbiaMontenegroKosovoTrinidad and TobagoSouth Sudan",
-    "description": "Explore Essen Steel\u2019s UAE manufacturing base and international market conversation across GCC, Asia, Europe, Africa, North America and Australia.",
+    "title": "Made in the Emirates, Connected to the World | Essen SteelFijiTanzaniaWestern SaharaCanadaUnited States of AmericaKazakhstanUzbekistanPapua New GuineaIndonesiaArgentinaChileDemocratic Republic of the CongoSomaliaKenyaSudanChadHaitiDominican RepublicRussiaThe BahamasFalkland IslandsNorwayGreenlandFrench Southern and Antarctic LandsEast TimorSouth AfricaLesothoMexicoUruguayBrazilBoliviaPeruColombiaPanamaCosta RicaNicaraguaHondurasEl SalvadorGuatemalaBelizeVenezuelaGuyanaSurinameFranceEcuadorPuerto RicoJamaicaCubaZimbabweBotswanaNamibiaSenegalMaliMauritaniaBeninNigerNigeriaCameroonTogoGhanaIvory CoastGuineaGuinea-BissauLiberiaSierra LeoneBurkina FasoCentral African RepublicRepublic of the CongoGabonEquatorial GuineaZambiaMalawiMozambiqueEswatiniAngolaBurundiIsraelLebanonMadagascarPalestineThe GambiaTunisiaAlgeriaJordanUnited Arab EmiratesQatarKuwaitIraqOmanVanuatuCambodiaThailandLaosMyanmarVietnamNorth KoreaSouth KoreaMongoliaIndiaBangladeshBhutanNepalPakistanAfghanistanTajikistanKyrgyzstanTurkmenistanIranSyriaArmeniaSwedenBelarusUkrainePolandAustriaHungaryMoldovaRomaniaLithuaniaLatviaEstoniaGermanyBulgariaGreeceTurkeyAlbaniaCroatiaSwitzerlandLuxembourgBelgiumNetherlandsPortugalSpainIrelandNew CaledoniaSolomon IslandsNew ZealandAustraliaSri LankaPeople's Republic of ChinaTaiwanItalyDenmarkUnited KingdomIcelandAzerbaijanGeorgiaPhilippinesMalaysiaBruneiSloveniaFinlandSlovakiaCzech RepublicEritreaJapanParaguayYemenSaudi ArabiaTurkish Republic of Northern CyprusCyprusMoroccoEgyptLibyaEthiopiaDjiboutiSomalilandUgandaRwandaBosnia and HerzegovinaNorth MacedoniaSerbiaMontenegroKosovoTrinidad and TobagoSouth Sudan",
+    "description": "Explore Essen Steel\u2019s KIZAD manufacturing base within KEZAD Group, proximity to Khalifa Port and road links supporting regional and international supply.",
     "h1": "Made in the Emirates.Open to the world.",
     "status": "In Review",
     "environment": "Cloudflare Pages review",

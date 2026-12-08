@@ -3,6 +3,7 @@ from html import escape
 import json
 import re
 from pathlib import Path
+from brand_refresh import homepage_slider, page_content as brand_content, metadata as brand_metadata
 from redesign import upgrade_navigation
 from client_updates import main_navigation as client_navigation, finalise_page, strip_link_arrows
 from client_updates import PRODUCTS as CLIENT_PRODUCTS
@@ -66,7 +67,8 @@ def main_navigation():
 def page(path,title,description,body):
     if 'data-design="editorial"' not in body:
         body = place_images(path, body)
-    body = finalise_page(body,path)
+    body = brand_content(finalise_page(body,path),path)
+    title,description = brand_metadata(path,title,description)
     links = ''.join(link('/'+slug+'/',name) for name,slug in nav)
     main_menu = client_navigation()
     footer_links = link('/about/','About') + links
@@ -84,10 +86,15 @@ def page(path,title,description,body):
 .footer{{background:#000;color:#fff}}
 .footer .logo{{filter:brightness(0) invert(1)}}
 </style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" sizes="any" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/client-edition.css"></head>
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/editorial.css"><link rel="stylesheet" href="/assets/client-edition.css"><link rel="stylesheet" href="/assets/brand-refresh.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="wrap bar site-header"><div class="header-utility"><a href="tel:+97125109000">Call 02 510 9000</a><a href="https://www.linkedin.com/company/essen-steel/" target="_blank" rel="noopener">LinkedIn ↗</a></div>{logo}<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="menu-toggle-label">Menu</span><span class="menu-toggle-icon" aria-hidden="true"></span></button><nav id="main-navigation" class="main-navigation" aria-label="Main">{main_menu}</nav></header>
 <script src="/assets/navigation.js" defer></script>\n<main id="main">{body}</main>
@@ -150,31 +157,7 @@ factory = '<div class="factory"><div class="factory-inner"><div class="wrap"><sp
 hero_applications = [('infra', 'Infrastructure', 'Prestressing strand for concrete bridges, rail structures and civil works.'), ('construction', 'Construction', 'PC strand for precast and post-tensioned concrete construction.'), ('power', 'Power Transmission', 'Steel core wire and strand for ACSR overhead conductors.'), ('telecommunications', 'Telecommunications', 'Steel wire for duct and cable installation applications.'), ('other', 'Agriculture and Fencing', 'Galvanised steel wire for fencing, mesh and crop support.'), ('manufacturing', 'Manufacturing', 'Steel wire for cable production, spring forming and other industrial manufacturing.'), ('bedding', 'Bedding', 'Steel spring wire for mattress component manufacturing.')]
 
 def homepage_hero():
-    applications = list(hero_applications)
-    applications.insert(1, ('rail', 'Rail infrastructure', 'PC strands for hollow-core slabs used in Etihad Rail micro stations and platforms.'))
-    count = len(applications) + 1
-    opening = '<section class="hero"><img class="outline" src="/assets/outline.png" alt=""><div class="wrap"><h1>Steel Wire. Steel Strand.</h1><p>Made in the Emirates for concrete infrastructure, overhead power networks and industrial production.</p>'+button('/products/','Explore Products')+'</div></section>'
-    opening = opening.replace('<section class="hero">', f'<section class="hero hero-slide" data-slide-title="Essen Steel" aria-label="1 of {count}">', 1)
-    slides = [opening]
-    for index, (key, title, description) in enumerate(applications, 2):
-        destination = 'infra' if key == 'rail' else key
-        image = f'sliders/{key}-v2.webp' if key in ('rail','manufacturing') else f'sliders/{key}-v1.webp'
-        slides.append(
-            f'<section class="hero hero-slide hero-application" hidden data-slide-title="{escape(title, quote=True)}" '
-            f'data-slide-image="{image}" aria-label="{index} of {count}">'
-            f'<div class="wrap"><span class="eyebrow">Applications</span><h2>{escape(title)}</h2>'
-            f'<p>{escape(description)}</p>{button("/sectors/#" + destination, "Explore application")}'
-            '</div></section>'
-        )
-    controls = (
-        '<div class="hero-controls" hidden aria-label="Slide controls">'
-        '<button type="button" data-slide-step="-1" aria-label="Previous slide">←</button>'
-        f'<span class="hero-counter" aria-hidden="true">1 / {count}</span>'
-        '<button type="button" data-slide-step="1" aria-label="Next slide">→</button>'
-        '<span class="hero-announcement" role="status"></span></div>'
-    )
-    return ('<div class="hero-slider" role="region" aria-roledescription="carousel" aria-label="Essen Steel and its applications">'
-            + ''.join(slides) + controls + '</div><script src="/assets/hero-slider.js" defer></script>')
+    return homepage_slider()
 
 hero = homepage_hero()
 resources = '''<div class="dual"><div><span class="eyebrow">Technical Resources</span><h2 class="normal">Product Data and Documentation</h2><p>Request the specification and documentation for your application.</p><a class="textlink" href="/downloads/">View Technical Resources →</a></div>

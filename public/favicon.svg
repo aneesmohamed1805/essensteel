@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="1000" height="1000" viewBox="0 0 1000 1000">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,1000)" d="M0 1000H1000V0H0Z"/>
+</clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Layer 1">
+<g clip-path="url(#clip_1)">
+<path transform="matrix(1,0,0,-1,997.5824,496.3248)" d="M0 0C0-273.314-221.565-494.879-494.879-494.879-768.194-494.879-989.759-273.314-989.759 0-989.759 273.314-768.194 494.879-494.879 494.879-221.565 494.879 0 273.314 0 0" fill="#f26f21"/>
+</g>
+<path transform="matrix(1,0,0,-1,325.8132,271.63893)" d="M0 0-111.031-64.1V-393.571L.642-458.046Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,358.5345,748.2061)" d="M0 0 127.298-73.496 126.397 568.435-.692 495.061Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,644.2885,252.48938)" d="M0 0-127.299 73.496-126.405-565.428 .685-492.054Z" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,754.3907,317.81983)" d="M0 0V-365.311L31.044-347.391V-17.927Z" fill="#ffffff"/>
+</g>
+</svg>
