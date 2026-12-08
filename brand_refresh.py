@@ -8,11 +8,11 @@ def cta(url,text,button=False):
 def homepage_slider():
  slides=[
  ('Made for the work ahead','Steel wire.<br>Steel strand.','Made in the Emirates for concrete infrastructure, overhead power networks and industrial production.','sliders/opening-v1.webp','/products/','Explore products'),
- ('Made in the Emirates','Made here.<br>With purpose.','Emirati manufacturing brings product knowledge, production capability and technical collaboration together at Essen’s KIZAD base.','company/exterior-v2.webp','/about/','Meet Essen Steel'),
- ('Green manufacturing','Responsibility,<br>in the making.','Mechanical descaling, inline E-Phos and Galva Green put surface preparation and resource use within the manufacturing conversation.','company/controls-v1.webp','/sustainability/','Explore green manufacturing'),
+ ('Made in the Emirates','Made here.<br>With purpose.','Emirati manufacturing brings product knowledge, production capability and technical collaboration together at Essen’s KIZAD base.','sliders/essen-emirates-mood-v1.webp','/about/','Meet Essen Steel'),
+ ('Green manufacturing','Responsibility,<br>in the making.','Mechanical descaling, inline E-Phos and Galva Green put surface preparation and resource use within the manufacturing conversation.','sliders/essen-green-mood-v1.webp','/sustainability/','Explore green manufacturing'),
  ('Power transmission','Strength within<br>the connection.','Steel core wire and strand reinforce ACSR overhead conductors, supporting the networks that carry electricity.','sliders/power-v1.webp','/products/acsr/','Explore steel core wire'),
  ('Industrial applications','Material for<br>what comes next.','Wire selected for cable production, spring forming and the requirements of downstream manufacturing.','sliders/manufacturing-v2.webp','/sectors/#manufacturing','Explore industrial applications'),
- ('KIZAD / Abu Dhabi','Made in the Emirates.<br>Connected to the world.','A base in KIZAD, close to Khalifa Port and major road networks, supports regional and international supply planning.','company/packed-v1.webp','/markets/','Explore our manufacturing base')]
+ ('KIZAD / Abu Dhabi','Made in the Emirates.<br>Connected to the world.','A base in KIZAD, close to Khalifa Port and major road networks, supports regional and international supply planning.','sliders/essen-supply-mood-v1.webp','/markets/','Explore our manufacturing base')]
  out=[]
  for i,(k,t,d,img,url,label) in enumerate(slides):
   tag='h1' if i==0 else 'h2'
